@@ -48,4 +48,13 @@ python make_figures.py Fig2 ExtendedDataFig6    # the named figures
 
 ## Citation
 
-The reference will be added on publication.
+Philipp Flotho, Moritz Piening, Pirya Rani, Matthias Flotho, Andreas Keller. scPrior: a domain-specific prior improves
+single-cell analysis from few labels across studies and species (2026).
+
+```bibtex
+@article{flotho2026scprior,
+  title  = {{scPrior}: a domain-specific prior improves single-cell analysis from few labels across studies and species},
+  author = {Flotho, Philipp and Piening, Moritz and Rani, Pirya and Flotho, Matthias and Keller, Andreas},
+  year   = {2026}
+}
+```
