@@ -1,0 +1,4 @@
+name,tool,workers,datasets,datasets_done,cells_done,wall_s,cells_per_s,min_per_million,peak_rss_gb,completed
+scprior_10m_32w,scprior,32,611.0,592.0,9699328.0,952.4022,10184.0671,1.6365432739257812,1.8123,False
+scprior_10m_64w,scprior,64,611.0,601.0,9846784.0,582.7494,16897.1151,0.9863616384801374,1.8083,False
+splat_1m_32p,splat,32,62.0,62.0,1015808.0,101.0592,10051.6179,1.6581086189516128,8.1286,True

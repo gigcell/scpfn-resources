@@ -1,0 +1,118 @@
+mode,name,statistic,mean_over_atlases,distance_scaled
+scprior_full,"scPrior, full configuration",c2st_auroc,0.9300895589590074,0.8620321445460496
+scprior_full,"scPrior, full configuration",knn_precision,0.784638671875,0.19208647561588735
+scprior_full,"scPrior, full configuration",knn_recall,0.5354248046874999,0.4478044113203748
+scprior_full,"scPrior, full configuration",ks_log_libsize,0.300869140625,0.28642667291667706
+scprior_full,"scPrior, full configuration",ks_detection_rate,0.3559326171875,0.34535212665640974
+scprior_full,"scPrior, full configuration",ks2d_mean_var,0.2392333984375,0.25971099485997573
+scprior_full,"scPrior, full configuration",ks2d_mean_detection,0.254169921875,0.2778656645669021
+scprior_full,"scPrior, full configuration",ks_cellcell_corr,0.43277122064579254,0.41738006378866727
+scprior_full,"scPrior, full configuration",spectrum_distance,0.0405414991513273,0.16038572052644542
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",c2st_auroc,0.9368523597717285,0.8753784932616337
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",knn_precision,0.780322265625,0.19653092006033188
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",knn_recall,0.5062451171875,0.4778980763420284
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",ks_log_libsize,0.29769531250000003,0.28318531114579654
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",ks_detection_rate,0.3433984375,0.3326120402997667
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",ks2d_mean_var,0.23835937499999998,0.2586898357588239
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",ks2d_mean_detection,0.251123046875,0.2743019663161982
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",ks_cellcell_corr,0.4578560726516634,0.4431664941767596
+scprior_full_ambient,"scPrior, full configuration + ambient RNA",spectrum_distance,0.042033021434430676,0.1668411389233687
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",c2st_auroc,0.956290597319603,0.9137397438609851
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",knn_precision,0.6294384765625,0.35189039718451487
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",knn_recall,0.28446777343749996,0.7066220163158425
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",ks_log_libsize,0.34722167968749995,0.33376551490278406
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",ks_detection_rate,0.4693798828125,0.4606630602014988
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",ks2d_mean_var,0.2046337890625,0.21928678597303913
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",ks2d_mean_detection,0.2311572265625,0.2509494628752877
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",ks_cellcell_corr,0.45544260640900197,0.44068552760594487
+scprior_technical_noise_defaults,"scPrior + technical noise, defaults",spectrum_distance,0.03677794845703948,0.14409679567102307
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",c2st_auroc,0.929438022375107,0.8607463408250029
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",knn_precision,0.80830078125,0.1677224736048265
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",knn_recall,0.544296875,0.4386544465706516
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",ks_log_libsize,0.321044921875,0.30703176035864427
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",ks_detection_rate,0.34337890625,0.3325921881979254
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",ks2d_mean_var,0.237890625,0.2581421750118375
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",ks2d_mean_detection,0.2505029296875,0.27357666234530176
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",ks_cellcell_corr,0.437713123776908,0.4224601830991332
+scprior_technical_noise_calibrated,"scPrior + technical noise, calibrated",spectrum_distance,0.042046660582095816,0.16690017015994713
+scprior_base,"scPrior, base configuration",c2st_auroc,0.9836230880022049,0.9676802578606394
+scprior_base,"scPrior, base configuration",knn_precision,0.5818457031250001,0.4008949220713926
+scprior_base,"scPrior, base configuration",knn_recall,0.2978466796875,0.6928240507603988
+scprior_base,"scPrior, base configuration",ks_log_libsize,0.30185546875,0.2874339884208585
+scprior_base,"scPrior, base configuration",ks_detection_rate,0.37002929687499997,0.3596803811603553
+scprior_base,"scPrior, base configuration",ks2d_mean_var,0.38412109375,0.42898950887381554
+scprior_base,"scPrior, base configuration",ks2d_mean_detection,0.22484375,0.24356506890387722
+scprior_base,"scPrior, base configuration",ks_cellcell_corr,0.5799759968199608,0.5687018939003823
+scprior_base,"scPrior, base configuration",spectrum_distance,0.0652579108665286,0.26736017253413386
+splat_default,Splat,c2st_auroc,1.0,1.0
+splat_default,Splat,knn_precision,0.0,1.0
+splat_default,Splat,knn_recall,0.0,1.0
+splat_default,Splat,ks_log_libsize,0.9995751953124999,1.0
+splat_default,Splat,ks_detection_rate,1.0,1.0
+splat_default,Splat,ks2d_mean_var,0.6866601562500001,0.7824588826579804
+splat_default,Splat,ks2d_mean_detection,0.6799267578125,0.7758410956087698
+splat_default,Splat,ks_cellcell_corr,0.9995396587573385,1.0
+splat_default,Splat,spectrum_distance,0.04083381885299372,0.1616509017451894
+splatpop_default,splatPop,c2st_auroc,1.0,1.0
+splatpop_default,splatPop,knn_precision,0.0,1.0
+splatpop_default,splatPop,knn_recall,0.0,1.0
+splatpop_default,splatPop,ks_log_libsize,0.9995312500000001,0.9999551196062495
+splatpop_default,splatPop,ks_detection_rate,1.0,1.0
+splatpop_default,splatPop,ks2d_mean_var,0.8728564453125,1.0
+splatpop_default,splatPop,ks2d_mean_detection,0.8715771484375001,1.0
+splatpop_default,splatPop,ks_cellcell_corr,0.90657656555773,0.904436895585734
+splatpop_default,splatPop,spectrum_distance,0.23453410041222428,1.0
+symsim_default,SymSim,c2st_auroc,0.9989500105381012,0.9979278518036745
+symsim_default,SymSim,knn_precision,0.37755859375,0.6112418300653595
+symsim_default,SymSim,knn_recall,0.7858203125,0.18956591801792733
+symsim_default,SymSim,ks_log_libsize,0.9688037109375001,0.9685737509537085
+symsim_default,SymSim,ks_detection_rate,0.9663281250000001,0.9657749764256292
+symsim_default,SymSim,ks2d_mean_var,0.563037109375,0.6380247702392022
+symsim_default,SymSim,ks2d_mean_detection,0.566162109375,0.6427792277511578
+symsim_default,SymSim,ks_cellcell_corr,0.8085824363992172,0.803702046147662
+symsim_default,SymSim,spectrum_distance,0.10926690972561115,0.4578343639582023
+sergio_default,SERGIO,c2st_auroc,0.9970194375514984,0.9941178770589474
+sergio_default,SERGIO,knn_precision,0.4904931640625,0.494957264957265
+sergio_default,SERGIO,knn_recall,0.09055664062499999,0.9066069090542854
+sergio_default,SERGIO,ks_log_libsize,0.7663623046875,0.7618247370756933
+sergio_default,SERGIO,ks_detection_rate,0.449833984375,0.4407960692838354
+sergio_default,SERGIO,ks2d_mean_var,0.43586666666666674,0.4894460829896193
+sergio_default,SERGIO,ks2d_mean_detection,0.3931083333333333,0.44037137086257855
+sergio_default,SERGIO,ks_cellcell_corr,0.9320389398910249,0.9306114069245848
+sergio_default,SERGIO,spectrum_distance,0.057723167269566875,0.23474924678200734
+splat_estimate,"Splat, fitted",c2st_auroc,0.9311545968055726,0.8641339906434263
+splat_estimate,"Splat, fitted",knn_precision,0.71720703125,0.26151835093011566
+splat_estimate,"Splat, fitted",knn_recall,0.36640625,0.6221170309195287
+splat_estimate,"Splat, fitted",ks_log_libsize,0.23448242187500004,0.21862735809068837
+splat_estimate,"Splat, fitted",ks_detection_rate,0.26066406249999996,0.24851853690009423
+splat_estimate,"Splat, fitted",ks2d_mean_var,0.20519531250000003,0.21994283790953334
+splat_estimate,"Splat, fitted",ks2d_mean_detection,0.1546240234375,0.1614343885459083
+splat_estimate,"Splat, fitted",ks_cellcell_corr,0.5260214346868884,0.5132383193001074
+splat_estimate,"Splat, fitted",spectrum_distance,0.07039881224430306,0.2896103726865597
+scdesign3_fit,"scDesign3, fitted",c2st_auroc,0.8687814939022065,0.7410410288848231
+scdesign3_fit,"scDesign3, fitted",knn_precision,0.8186865234375,0.15702865761689289
+scdesign3_fit,"scDesign3, fitted",knn_recall,0.6157080078125,0.365006546480008
+scdesign3_fit,"scDesign3, fitted",ks_log_libsize,0.2751220703125,0.2601317488892103
+scdesign3_fit,"scDesign3, fitted",ks_detection_rate,0.3580126953125,0.3474663755025063
+scdesign3_fit,"scDesign3, fitted",ks2d_mean_var,0.0992822265625,0.0962000330878368
+scdesign3_fit,"scDesign3, fitted",ks2d_mean_detection,0.09776367187499999,0.09492915436410257
+scdesign3_fit,"scDesign3, fitted",ks_cellcell_corr,0.34663817881604697,0.32883803504807263
+scdesign3_fit,"scDesign3, fitted",spectrum_distance,0.06174688848459984,0.2521642088310952
+anchor_ceiling_real_halves,two halves of the same atlas,c2st_auroc,0.4932845711708069,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,knn_precision,0.97119140625,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,knn_recall,0.96962890625,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,ks_log_libsize,0.02041015625,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,ks_detection_rate,0.016162109375,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,ks2d_mean_var,0.016943359375,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,ks2d_mean_detection,0.0166015625,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,ks_cellcell_corr,0.02674692907985108,0.0
+anchor_ceiling_real_halves,two halves of the same atlas,spectrum_distance,0.0034844315303038595,0.0
+anchor_floor_poisson,Poisson resample of the atlas,c2st_auroc,0.9980523860454559,0.9961563950025281
+anchor_floor_poisson,Poisson resample of the atlas,knn_precision,0.9175048828125,0.05527903469079942
+anchor_floor_poisson,Poisson resample of the atlas,knn_recall,0.062465820312499996,0.9355776009668647
+anchor_floor_poisson,Poisson resample of the atlas,ks_log_libsize,0.5793994140625001,0.5708835952187422
+anchor_floor_poisson,Poisson resample of the atlas,ks_detection_rate,0.7041259765625,0.6992654722318725
+anchor_floor_poisson,Poisson resample of the atlas,ks2d_mean_var,0.0795654296875,0.07316405291771969
+anchor_floor_poisson,Poisson resample of the atlas,ks2d_mean_detection,0.061572265625,0.05259881552721602
+anchor_floor_poisson,Poisson resample of the atlas,ks_cellcell_corr,0.8432135212818002,0.8393017004481874
+anchor_floor_poisson,Poisson resample of the atlas,spectrum_distance,0.0813370083094653,0.33695169162500965

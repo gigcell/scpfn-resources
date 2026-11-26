@@ -1,0 +1,37 @@
+model,view,label,method,panel,budget,delta,boot_lo,boot_hi
+G1v2p,all,scPFN,scPFN on all genes,l1,1,6.7031,4.5781,8.8906
+G1v2p,all,scPFN,scPFN on all genes,l1,10,4.1719,1.0,7.375
+G1v2p,all,scPFN,scPFN on all genes,l1,100,3.1719,-0.3281,6.7656
+G1v2p,all,scPFN,scPFN on all genes,l2s,1,7.7054,6.1518,9.25
+G1v2p,all,scPFN,scPFN on all genes,l2s,10,5.7054,3.3304,8.0625
+G1v2p,all,scPFN,scPFN on all genes,l2s,100,4.3571,1.598,7.1339
+lr,pca,LR on PCA,"logistic regression on principal components of the log-normalized expression, fitted to the support cells",l1,1,11.25,9.3594,13.1875
+lr,pca,LR on PCA,"logistic regression on principal components of the log-normalized expression, fitted to the support cells",l1,10,1.5313,-1.0781,4.1719
+lr,pca,LR on PCA,"logistic regression on principal components of the log-normalized expression, fitted to the support cells",l1,100,1.2031,-1.766,4.2187
+lr,pca,LR on PCA,"logistic regression on principal components of the log-normalized expression, fitted to the support cells",l2s,1,9.125,8.0625,10.2145
+lr,pca,LR on PCA,"logistic regression on principal components of the log-normalized expression, fitted to the support cells",l2s,10,8.9286,6.9107,10.9196
+lr,pca,LR on PCA,"logistic regression on principal components of the log-normalized expression, fitted to the support cells",l2s,100,7.0536,4.6964,9.4018
+tabpfn35,hvg2000,TabPFN-3.5,"TabPFN-3.5 on 2,000 highly variable genes",l1,1,8.5938,7.0469,10.1875
+tabpfn35,hvg2000,TabPFN-3.5,"TabPFN-3.5 on 2,000 highly variable genes",l1,10,1.7187,-1.1406,4.5313
+tabpfn35,hvg2000,TabPFN-3.5,"TabPFN-3.5 on 2,000 highly variable genes",l1,100,1.9062,-1.0312,4.8125
+tabpfn35,hvg2000,TabPFN-3.5,"TabPFN-3.5 on 2,000 highly variable genes",l2s,1,5.8839,5.0893,6.7054
+tabpfn35,hvg2000,TabPFN-3.5,"TabPFN-3.5 on 2,000 highly variable genes",l2s,10,4.5268,2.0268,6.9911
+tabpfn35,hvg2000,TabPFN-3.5,"TabPFN-3.5 on 2,000 highly variable genes",l2s,100,3.4286,0.8125,6.0982
+lr,hvg2000,Logistic regression,"logistic regression on 2,000 highly variable genes",l1,1,5.9531,4.4219,7.5625
+lr,hvg2000,Logistic regression,"logistic regression on 2,000 highly variable genes",l1,10,1.8906,-0.8437,4.6094
+lr,hvg2000,Logistic regression,"logistic regression on 2,000 highly variable genes",l1,100,3.1094,-0.0313,6.2031
+lr,hvg2000,Logistic regression,"logistic regression on 2,000 highly variable genes",l2s,1,8.5536,7.75,9.3839
+lr,hvg2000,Logistic regression,"logistic regression on 2,000 highly variable genes",l2s,10,9.7411,7.6339,11.8574
+lr,hvg2000,Logistic regression,"logistic regression on 2,000 highly variable genes",l2s,100,7.0714,4.6429,9.5446
+scgpt,embedding,scGPT,"scGPT (whole-human) cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l1,1,5.1875,2.7656,7.625
+scgpt,embedding,scGPT,"scGPT (whole-human) cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l1,10,1.8437,-1.4375,5.0625
+scgpt,embedding,scGPT,"scGPT (whole-human) cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l1,100,-0.6094,-3.9062,2.5938
+scgpt,embedding,scGPT,"scGPT (whole-human) cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l2s,1,2.8036,1.0801,4.4911
+scgpt,embedding,scGPT,"scGPT (whole-human) cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l2s,10,1.2679,-1.3393,3.8839
+scgpt,embedding,scGPT,"scGPT (whole-human) cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l2s,100,0.8304,-1.9554,3.5804
+geneformer_v2,embedding,Geneformer V2,"Geneformer V2 (316M) mean cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l1,1,9.9063,7.3438,12.4063
+geneformer_v2,embedding,Geneformer V2,"Geneformer V2 (316M) mean cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l1,10,3.3438,0.2188,6.4219
+geneformer_v2,embedding,Geneformer V2,"Geneformer V2 (316M) mean cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l1,100,2.6563,-0.2031,5.5469
+geneformer_v2,embedding,Geneformer V2,"Geneformer V2 (316M) mean cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l2s,1,8.5536,6.5355,10.5804
+geneformer_v2,embedding,Geneformer V2,"Geneformer V2 (316M) mean cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l2s,10,3.5625,1.0536,6.1339
+geneformer_v2,embedding,Geneformer V2,"Geneformer V2 (316M) mean cell embeddings, classified by nearest class mean with one labelled cell per class and by logistic regression on standardized embeddings with 10 or 100",l2s,100,3.4196,0.875,6.0

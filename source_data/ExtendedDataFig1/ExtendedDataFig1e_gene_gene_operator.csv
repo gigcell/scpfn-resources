@@ -1,0 +1,5 @@
+component,description,learned_parameters
+fit,"fitted to the support cells only, without gradients: class means and a pooled within-class covariance (diagonal + low rank, at most 32)",0
+gene,"gene path: whitened difference of the query to each class mean, per gene; Linear 1 to 448 without bias, added inside psi",448
+class,"class path: Mahalanobis distance, centred over classes, with rank and gate (3 scalars); MLP 3-448-896, added to h",404096
+gate,"gate for a class with n labelled cells: (n - 1)/(n + 3), zero when n = 1; both paths start at zero",0

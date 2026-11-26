@@ -1,0 +1,19 @@
+label,released,metric,problem_type,estimate,lo,hi,n_tasks,n_splits
+TabICLv2 + scPrior,tabicl_v2,AUC difference (pp),binary,-0.49793664854419645,-0.7770874304798154,-0.26583128877893997,15,303
+TabICLv2 + scPrior,tabicl_v2,minus log-loss difference,multiclass,-0.01268400748650903,-0.019364022625156303,-0.005850944693701343,6,138
+TabICLv2 + scPrior,tabicl_v2,BA difference (pp),all,-1.6100605319685566,-2.627496568133602,-0.7737369647339492,21,441
+Kumo-L + scPrior,kumo_large,AUC difference (pp),binary,-0.2570492121899835,-0.47931757889939275,-0.06354401444723538,15,303
+Kumo-L + scPrior,kumo_large,minus log-loss difference,multiclass,-0.01205588355358798,-0.01694170324042593,-0.006891119691071039,6,138
+Kumo-L + scPrior,kumo_large,BA difference (pp),all,-1.544799200244339,-2.447812808777765,-0.7763123412123082,21,441
+"Kumo-S, difficulty-matched",kumo_small_ref,AUC difference (pp),binary,-0.44960346992810035,-0.7018491762548078,-0.24856648661388742,15,303
+"Kumo-S, difficulty-matched",kumo_small_ref,minus log-loss difference,multiclass,-0.008793743026209248,-0.012229104730703474,-0.005577663904263311,6,138
+"Kumo-S, difficulty-matched",kumo_small_ref,BA difference (pp),all,-0.8376753197141256,-1.3416812540689687,-0.4093835358547291,21,441
+"Kumo-S, generic tables",kumo_small_ref,AUC difference (pp),binary,-0.226744477386401,-0.3724767353151382,-0.0863512673902618,15,303
+"Kumo-S, generic tables",kumo_small_ref,minus log-loss difference,multiclass,-0.007404047980501511,-0.013991653797849337,-0.001766066083558284,6,138
+"Kumo-S, generic tables",kumo_small_ref,BA difference (pp),all,-0.7386505156657228,-1.3554981723597055,-0.24299476117970595,21,441
+"Kumo-S, all scPrior tasks",kumo_small_ref,AUC difference (pp),binary,-0.4597839310856794,-0.7312307375700893,-0.24253329055807432,15,303
+"Kumo-S, all scPrior tasks",kumo_small_ref,minus log-loss difference,multiclass,-0.014639410689510565,-0.021629316789221236,-0.00785842136203517,6,138
+"Kumo-S, all scPrior tasks",kumo_small_ref,BA difference (pp),all,-1.4174469594073702,-2.1916551263859088,-0.7633194348685529,21,441
+"Kumo-S, cell type and donor only",kumo_small_ref,AUC difference (pp),binary,-0.4511254222746167,-0.6927312531659524,-0.2584313619057789,15,303
+"Kumo-S, cell type and donor only",kumo_small_ref,minus log-loss difference,multiclass,-0.009022831807446549,-0.012449939518219016,-0.005771187387383178,6,138
+"Kumo-S, cell type and donor only",kumo_small_ref,BA difference (pp),all,-0.7189167640392823,-1.2045600204206568,-0.31302773588744204,21,441

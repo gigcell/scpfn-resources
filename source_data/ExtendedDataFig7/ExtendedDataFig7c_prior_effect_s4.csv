@@ -1,0 +1,22 @@
+family,family_label,level,estimate,lo,hi,n_tasks,n_clusters,note
+age,Donor phenotype: age group,k2,-1.5543122344752194e-15,-2.500000000000003,2.5,2,2,
+age,Donor phenotype: age group,k4,1.875000000000001,,,1,1,1 query collection: no interval
+disease,Donor phenotype: disease vs control,k2,-1.5740740740740724,-2.4368686868686837,-0.509114583333335,8,7,
+disease,Donor phenotype: disease vs control,k4,0.2733686067019395,-2.118055555555556,2.9809670781893,7,6,
+disease,Donor phenotype: disease vs control,k8,-0.3530092592592583,-0.7118055555555542,-0.069444444444445,4,4,
+donor_all,"Donor phenotype (disease, sex masked, age)",k2,-0.9613245550745548,-1.8445757801226537,0.1334003298289015,16,14,
+donor_all,"Donor phenotype (disease, sex masked, age)",k4,0.1214325797659128,-1.2397394285997227,1.819342960630839,13,11,
+donor_all,"Donor phenotype (disease, sex masked, age)",k8,-0.6737990019240009,-2.022569444444444,0.6746933621933633,8,8,
+pert_unmasked,"Perturbation identity (Replogle, unmasked)",b1,3.288108636288517,,,4,1,1 query collection: no interval
+pert_unmasked,"Perturbation identity (Replogle, unmasked)",b10,5.169474544444903,,,4,1,1 query collection: no interval
+perturbation,"Perturbation identity (Replogle masked, sci-Plex3)",b1,0.7127311459525745,-3.1968352843558883,3.6449059686839216,7,2,
+perturbation,"Perturbation identity (Replogle masked, sci-Plex3)",b10,2.5273413394158246,-1.7342922980195563,5.723566567492361,7,2,
+sex_masked,Donor phenotype: sex (masked),k2,-0.4647667147667156,-1.902462121212121,1.014911014911014,6,6,
+sex_masked,Donor phenotype: sex (masked),k4,-0.4419913419913422,-2.878138528138529,1.3166666666666664,5,5,
+sex_masked,Donor phenotype: sex (masked),k8,-0.9945887445887434,-3.56060606060606,1.5714285714285727,4,4,
+sex_unmasked,Donor phenotype: sex (unmasked),k2,-2.6135161135161145,-6.150974025974029,0.4075877825877823,6,6,
+sex_unmasked,Donor phenotype: sex (unmasked),k4,-0.6296536796536799,-2.5753246753246755,1.3160173160173156,5,5,
+sex_unmasked,Donor phenotype: sex (unmasked),k8,0.1753246753246747,-1.5357142857142845,1.7045454545454517,4,4,
+stage,Developmental stage (zebrafish),b1,3.815855714223703,,,1,1,1 query collection: no interval
+stage,Developmental stage (zebrafish),b10,0.953519466077936,,,1,1,1 query collection: no interval
+stage,Developmental stage (zebrafish),b100,-2.891111314617026,,,1,1,1 query collection: no interval

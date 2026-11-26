@@ -1,0 +1,121 @@
+model,method,task,o20
+G1v2p,one sweep,"IFN-β, monocytes",0.6833333333333332
+G1v2p,one sweep,"IFN-β, CD4 T cells",0.65
+G1v2p,one sweep,"S1 cell type, task 1",0.20833333333333334
+G1v2p,one sweep,"S1 cell type, task 2",0.6666666666666666
+G1v2p,one sweep,"S1 cell type, task 3",0.4583333333333333
+G1v2p,one sweep,"S3, Arabidopsis",0.5416666666666667
+G1v2p,one sweep,"S3, fly",0.5416666666666666
+G1v2p,one sweep,"CRISPRi, K562 (1)",0.18333333333333335
+G1v2p,one sweep,"CRISPRi, K562 (2)",0.17500000000000002
+G1v2p,one sweep,"CRISPRi, RPE1",0.3
+G1v2p,one sweep,"Sex, unmasked (1)",0.2416666666666666
+G1v2p,one sweep,"Sex, unmasked (2)",0.5916666666666667
+G1v2p,"one sweep, linearized","IFN-β, monocytes",0.6833333333333332
+G1v2p,"one sweep, linearized","IFN-β, CD4 T cells",0.65
+G1v2p,"one sweep, linearized","S1 cell type, task 1",0.20833333333333334
+G1v2p,"one sweep, linearized","S1 cell type, task 2",0.65
+G1v2p,"one sweep, linearized","S1 cell type, task 3",0.4666666666666666
+G1v2p,"one sweep, linearized","S3, Arabidopsis",0.5499999999999999
+G1v2p,"one sweep, linearized","S3, fly",0.5499999999999999
+G1v2p,"one sweep, linearized","CRISPRi, K562 (1)",0.19166666666666665
+G1v2p,"one sweep, linearized","CRISPRi, K562 (2)",0.16666666666666666
+G1v2p,"one sweep, linearized","CRISPRi, RPE1",0.3083333333333333
+G1v2p,"one sweep, linearized","Sex, unmasked (1)",0.2416666666666667
+G1v2p,"one sweep, linearized","Sex, unmasked (2)",0.5833333333333334
+G1v2p,"one sweep, logit","IFN-β, monocytes",0.725
+G1v2p,"one sweep, logit","IFN-β, CD4 T cells",0.8333333333333334
+G1v2p,"one sweep, logit","S1 cell type, task 1",0.6
+G1v2p,"one sweep, logit","S1 cell type, task 2",0.7333333333333334
+G1v2p,"one sweep, logit","S1 cell type, task 3",0.6583333333333333
+G1v2p,"one sweep, logit","S3, Arabidopsis",0.6583333333333333
+G1v2p,"one sweep, logit","S3, fly",0.6750000000000002
+G1v2p,"one sweep, logit","CRISPRi, K562 (1)",0.6083333333333334
+G1v2p,"one sweep, logit","CRISPRi, K562 (2)",0.5916666666666667
+G1v2p,"one sweep, logit","CRISPRi, RPE1",0.6750000000000002
+G1v2p,"one sweep, logit","Sex, unmasked (1)",0.4083333333333334
+G1v2p,"one sweep, logit","Sex, unmasked (2)",0.9416666666666668
+G1v2p,gradient × input,"IFN-β, monocytes",0.5499999999999999
+G1v2p,gradient × input,"IFN-β, CD4 T cells",0.2833333333333333
+G1v2p,gradient × input,"S1 cell type, task 1",0.25
+G1v2p,gradient × input,"S1 cell type, task 2",0.48333333333333334
+G1v2p,gradient × input,"S1 cell type, task 3",0.42500000000000004
+G1v2p,gradient × input,"S3, Arabidopsis",0.5333333333333333
+G1v2p,gradient × input,"S3, fly",0.49166666666666664
+G1v2p,gradient × input,"CRISPRi, K562 (1)",0.21666666666666665
+G1v2p,gradient × input,"CRISPRi, K562 (2)",0.24166666666666667
+G1v2p,gradient × input,"CRISPRi, RPE1",0.3499999999999999
+G1v2p,gradient × input,"Sex, unmasked (1)",0.325
+G1v2p,gradient × input,"Sex, unmasked (2)",0.225
+G1v2p,integrated gradients,"IFN-β, monocytes",0.5499999999999999
+G1v2p,integrated gradients,"IFN-β, CD4 T cells",0.44166666666666665
+G1v2p,integrated gradients,"S1 cell type, task 1",0.30833333333333335
+G1v2p,integrated gradients,"S1 cell type, task 2",0.5666666666666668
+G1v2p,integrated gradients,"S1 cell type, task 3",0.4416666666666667
+G1v2p,integrated gradients,"S3, Arabidopsis",0.5166666666666667
+G1v2p,integrated gradients,"S3, fly",0.5083333333333333
+G1v2p,integrated gradients,"CRISPRi, K562 (1)",0.11666666666666665
+G1v2p,integrated gradients,"CRISPRi, K562 (2)",0.20833333333333334
+G1v2p,integrated gradients,"CRISPRi, RPE1",0.27499999999999997
+G1v2p,integrated gradients,"Sex, unmasked (1)",0.3333333333333333
+G1v2p,integrated gradients,"Sex, unmasked (2)",0.4083333333333334
+de,Wilcoxon test on support cells,"IFN-β, monocytes",0.4666666666666666
+de,Wilcoxon test on support cells,"IFN-β, CD4 T cells",0.24166666666666667
+de,Wilcoxon test on support cells,"S1 cell type, task 1",0.07500000000000001
+de,Wilcoxon test on support cells,"S1 cell type, task 2",0.3833333333333333
+de,Wilcoxon test on support cells,"S1 cell type, task 3",0.3666666666666667
+de,Wilcoxon test on support cells,"S3, Arabidopsis",0.3333333333333333
+de,Wilcoxon test on support cells,"S3, fly",0.4083333333333334
+de,Wilcoxon test on support cells,"CRISPRi, K562 (1)",0.03333333333333333
+de,Wilcoxon test on support cells,"CRISPRi, K562 (2)",0.025000000000000005
+de,Wilcoxon test on support cells,"CRISPRi, RPE1",0.09166666666666667
+de,Wilcoxon test on support cells,"Sex, unmasked (1)",0.10000000000000002
+de,Wilcoxon test on support cells,"Sex, unmasked (2)",0.375
+k2b_l40k,exact deletion,"IFN-β, monocytes",0.39999999999999997
+k2b_l40k,exact deletion,"IFN-β, CD4 T cells",0.30833333333333335
+k2b_l40k,exact deletion,"S1 cell type, task 1",0.20833333333333334
+k2b_l40k,exact deletion,"S1 cell type, task 2",0.3499999999999999
+k2b_l40k,exact deletion,"S1 cell type, task 3",0.4166666666666667
+k2b_l40k,exact deletion,"S3, Arabidopsis",0.15
+k2b_l40k,exact deletion,"S3, fly",0.3499999999999999
+k2b_l40k,exact deletion,"CRISPRi, K562 (1)",0.11666666666666665
+k2b_l40k,exact deletion,"CRISPRi, K562 (2)",0.11666666666666665
+k2b_l40k,exact deletion,"CRISPRi, RPE1",0.2833333333333333
+k2b_l40k,exact deletion,"Sex, unmasked (1)",0.19166666666666665
+k2b_l40k,exact deletion,"Sex, unmasked (2)",0.30833333333333335
+lr,|coefficient|,"IFN-β, monocytes",0.06666666666666667
+lr,|coefficient|,"IFN-β, CD4 T cells",0.0
+lr,|coefficient|,"S1 cell type, task 1",0.008333333333333333
+lr,|coefficient|,"S1 cell type, task 2",0.08333333333333333
+lr,|coefficient|,"S1 cell type, task 3",0.008333333333333333
+lr,|coefficient|,"S3, Arabidopsis",0.0
+lr,|coefficient|,"S3, fly",0.0
+lr,|coefficient|,"CRISPRi, K562 (1)",0.03333333333333333
+lr,|coefficient|,"CRISPRi, K562 (2)",0.016666666666666666
+lr,|coefficient|,"CRISPRi, RPE1",0.05000000000000001
+lr,|coefficient|,"Sex, unmasked (1)",0.09999999999999999
+lr,|coefficient|,"Sex, unmasked (2)",0.3333333333333333
+lr,coefficient × expression,"IFN-β, monocytes",0.4666666666666666
+lr,coefficient × expression,"IFN-β, CD4 T cells",0.3333333333333333
+lr,coefficient × expression,"S1 cell type, task 1",0.125
+lr,coefficient × expression,"S1 cell type, task 2",0.4166666666666667
+lr,coefficient × expression,"S1 cell type, task 3",0.4749999999999999
+lr,coefficient × expression,"S3, Arabidopsis",0.10833333333333334
+lr,coefficient × expression,"S3, fly",0.4000000000000001
+lr,coefficient × expression,"CRISPRi, K562 (1)",0.20833333333333334
+lr,coefficient × expression,"CRISPRi, K562 (2)",0.17500000000000002
+lr,coefficient × expression,"CRISPRi, RPE1",0.2416666666666667
+lr,coefficient × expression,"Sex, unmasked (1)",0.15
+lr,coefficient × expression,"Sex, unmasked (2)",0.25833333333333336
+tabpfn35,exact deletion,"IFN-β, monocytes",0.4083333333333334
+tabpfn35,exact deletion,"IFN-β, CD4 T cells",0.3666666666666667
+tabpfn35,exact deletion,"S1 cell type, task 1",0.24166666666666667
+tabpfn35,exact deletion,"S1 cell type, task 2",0.3333333333333333
+tabpfn35,exact deletion,"S1 cell type, task 3",0.42500000000000004
+tabpfn35,exact deletion,"S3, Arabidopsis",0.15833333333333335
+tabpfn35,exact deletion,"S3, fly",0.35833333333333334
+tabpfn35,exact deletion,"CRISPRi, K562 (1)",0.10000000000000002
+tabpfn35,exact deletion,"CRISPRi, K562 (2)",0.17500000000000002
+tabpfn35,exact deletion,"CRISPRi, RPE1",0.24166666666666667
+tabpfn35,exact deletion,"Sex, unmasked (1)",0.19999999999999998
+tabpfn35,exact deletion,"Sex, unmasked (2)",0.225

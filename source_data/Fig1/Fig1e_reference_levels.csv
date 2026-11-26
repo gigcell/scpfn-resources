@@ -1,0 +1,11 @@
+mode,name,atlas,genes,n_datasets,c2st_auroc_mean,knn_recall_mean,ks_log_libsize_mean
+anchor_ceiling_real_halves,two halves of the same atlas,fb5eeccf-3c2a-473c-b6e3-7a1dda18d42d,2048,1,0.4981775879859924,0.966796875,0.018798828125
+anchor_ceiling_real_halves,two halves of the same atlas,c893ddc3-f25b-45e2-8c9e-155918b4261c,2048,1,0.4829044938087463,0.96142578125,0.025634765625
+anchor_ceiling_real_halves,two halves of the same atlas,cdbff22b-a287-460d-afae-7b497e403491,2048,1,0.4917739629745483,0.979736328125,0.015869140625
+anchor_ceiling_real_halves,two halves of the same atlas,b07fb54c-d7ad-4995-8bb0-8f3d8611cabe,2048,1,0.5046143531799316,0.965087890625,0.0224609375
+anchor_ceiling_real_halves,two halves of the same atlas,b3c9904b-2ffd-4038-8620-ee1c5b072e9c,2048,1,0.4889524579048157,0.97509765625,0.019287109375
+anchor_floor_poisson,Poisson resample of the atlas,fb5eeccf-3c2a-473c-b6e3-7a1dda18d42d,2048,10,0.9982694208621978,0.077099609375,0.547216796875
+anchor_floor_poisson,Poisson resample of the atlas,c893ddc3-f25b-45e2-8c9e-155918b4261c,2048,10,0.9969599783420564,0.00126953125,0.6748046875
+anchor_floor_poisson,Poisson resample of the atlas,cdbff22b-a287-460d-afae-7b497e403491,2048,10,0.997986936569214,0.1159912109375,0.6109375
+anchor_floor_poisson,Poisson resample of the atlas,b07fb54c-d7ad-4995-8bb0-8f3d8611cabe,2048,10,0.9978167116641998,0.0909912109375,0.5028564453125
+anchor_floor_poisson,Poisson resample of the atlas,b3c9904b-2ffd-4038-8620-ee1c5b072e9c,2048,10,0.999228882789612,0.0269775390625,0.561181640625

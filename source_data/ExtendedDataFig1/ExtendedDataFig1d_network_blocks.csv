@@ -1,0 +1,17 @@
+stage,block,kind,operation,output_shape,learned_parameters
+1,views,computed,"per cell and gene, a view v: log-normalized value; value standardized with the support mean and s.d.; detected or not; square root of the share of the cell's counts (count input only)","[., G, 4 | 3]",0
+1,features,computed,"per-gene input: v, gene statistics of the support and of the cell's own class","[N, G, 10 | 9]",0
+1,phi,learned MLP,"phi: Linear-GELU-Linear-LayerNorm, shared by all cells and genes","[N, G, 64]",5632
+1,pool_genes,computed,"pool over genes R: mean, RMS, max, log-mean-exp","[N, 256]",0
+1,rows,learned MLP,"Linear-GELU-LayerNorm, then 3 residual pre-norm MLP blocks (width 1,792)","[N, 448]",4942336
+1,routing,learned attention,8 learned queries weight the cells of each class (softmax within the class),"[C, k, N]",405888
+1,summaries,computed,class summaries: weighted averages of v per gene; up to 4 active per class,"[C, k, G, 4 | 3]",0
+2,relations,computed,"relation features for every query, class, summary and gene: v, summary, product, |difference|, gene and class statistics","[Q, C, k, G, 28 | 22]",0
+2,psi,learned MLP,psi: Linear (28 | 22 to 448)-GELU-Linear-LayerNorm,"[Q, C, k, G, 224]",124320
+2,pool_genes,computed,"pool over genes R, as in stage 1","[Q, C, k, 896]",0
+2,tokens,learned MLP,Linear-GELU-LayerNorm + learned role embedding: one token per class summary,"[Q, C, k, 448]",406336
+3,programs,learned attention,cross-attention (8 heads): 8 learned program queries read the summary tokens,"[Q, C, 8, 448]",809088
+3,transformer,learned attention,"learned mode token (counts or log-normalized), 2 pre-norm transformer layers (8 heads, feed-forward width 1,792)","[Q, C, 8, 448]",4829440
+3,pool_tokens,computed,pool the program tokens: mean || max,"h: [Q, C, 896]",0
+3,classifier,learned MLP,classifier MLP 896-448-1,"[Q, C]",402305
+3,softmax,computed,softmax over classes: class probabilities for every query cell,"[Q, C]",0

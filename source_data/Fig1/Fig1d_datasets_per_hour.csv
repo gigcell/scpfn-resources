@@ -1,0 +1,7 @@
+tool,seconds,kind,capped,per_h_one_core,per_h_16_cores,kind_16,how_16,training_consumed_per_h_last_stage,training_consumed_per_h_first_stage
+scPrior,40.8,measured,False,88.23529411764706,1113.8169188390755,measured,"16 workers, one million cells",54.244933147553944,380.11738890163116
+Splat,43.2,measured,False,83.33333333333333,1202.5862068965519,measured,"16 workers, one million cells",54.244933147553944,380.11738890163116
+splatPop,443.85,measured,False,8.110848259547144,120.02895698587284,measured,16 independent processes,54.244933147553944,380.11738890163116
+SymSim,8141.17,extrapolated,True,0.4421968832489679,7.075150131983486,bound,upper bound: 16 times the one-core value (no multi-core option; not run),54.244933147553944,380.11738890163116
+scDesign3,9655.15,extrapolated,True,0.3728580084203767,4.129520103880372,measured,"multi-core option, 16 cores",54.244933147553944,380.11738890163116
+SERGIO,49943.21,extrapolated,False,0.07208187058861455,1.1533099294178328,bound,upper bound: 16 times the one-core value (no multi-core option; not run),54.244933147553944,380.11738890163116

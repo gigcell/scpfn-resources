@@ -1,0 +1,561 @@
+mechanism,row,column,value
+mean programs,0,0,76.10181041880128
+mean programs,0,1,80.43489624285952
+mean programs,0,2,72.22634434002008
+mean programs,0,3,80.84315203505258
+mean programs,0,4,77.7046422214362
+mean programs,0,5,86.13135300158109
+mean programs,0,6,4.810773318141234
+mean programs,0,7,0.0
+mean programs,0,8,0.20851293013656286
+mean programs,0,9,0.0
+mean programs,0,10,5.548189996242615
+mean programs,0,11,0.8405293456391217
+mean programs,0,12,92.74202726093499
+mean programs,0,13,84.67437635598351
+mean programs,0,14,9.142151189977502
+mean programs,0,15,10.100366835752226
+mean programs,0,16,0.0
+mean programs,0,17,1.8640756093315816
+mean programs,0,18,0.0
+mean programs,0,19,0.0
+mean programs,0,20,48.67181510387719
+mean programs,0,21,9.335727572903094
+mean programs,0,22,0.0
+mean programs,0,23,0.0
+mean programs,1,0,82.50741465555261
+mean programs,1,1,76.76219660791936
+mean programs,1,2,78.8034378513385
+mean programs,1,3,77.18180076786518
+mean programs,1,4,79.33269622581854
+mean programs,1,5,74.1472868244985
+mean programs,1,6,0.0
+mean programs,1,7,0.0
+mean programs,1,8,0.0
+mean programs,1,9,0.28344977446897496
+mean programs,1,10,0.0
+mean programs,1,11,3.7660570421969046
+mean programs,1,12,88.38402037107085
+mean programs,1,13,89.31675201852059
+mean programs,1,14,0.0
+mean programs,1,15,0.0
+mean programs,1,16,0.0
+mean programs,1,17,2.5939246043898208
+mean programs,1,18,0.0
+mean programs,1,19,0.0
+mean programs,1,20,100.0
+mean programs,1,21,2.012866829722662
+mean programs,1,22,0.0
+mean programs,1,23,0.0
+mean programs,2,0,82.10256643647789
+mean programs,2,1,81.2978172944603
+mean programs,2,2,72.93809392264112
+mean programs,2,3,83.8516104139725
+mean programs,2,4,76.49450099783287
+mean programs,2,5,74.36905941923351
+mean programs,2,6,0.47865355482128397
+mean programs,2,7,0.0
+mean programs,2,8,1.0131200049557376
+mean programs,2,9,0.0
+mean programs,2,10,9.061150581361867
+mean programs,2,11,0.0
+mean programs,2,12,0.0
+mean programs,2,13,3.094210942835747
+mean programs,2,14,88.22597934949412
+mean programs,2,15,91.62429242886452
+mean programs,2,16,0.0
+mean programs,2,17,0.0
+mean programs,2,18,1.2288642186931693
+mean programs,2,19,0.0
+mean programs,2,20,3.39369797929779
+mean programs,2,21,52.65049950460229
+mean programs,2,22,0.0
+mean programs,2,23,0.385162109112514
+mean programs,3,0,82.22520639245522
+mean programs,3,1,78.85460329190681
+mean programs,3,2,75.68740106460218
+mean programs,3,3,83.09892783154316
+mean programs,3,4,71.19835603938613
+mean programs,3,5,74.84567931982234
+mean programs,3,6,0.19761445266692207
+mean programs,3,7,0.0
+mean programs,3,8,0.13997132124584621
+mean programs,3,9,0.0
+mean programs,3,10,4.493698944290841
+mean programs,3,11,0.0
+mean programs,3,12,0.0
+mean programs,3,13,1.6659084235050008
+mean programs,3,14,77.71218204897097
+mean programs,3,15,100.0
+mean programs,3,16,0.0
+mean programs,3,17,0.0
+mean programs,3,18,4.305637554518564
+mean programs,3,19,0.0
+mean programs,3,20,0.0
+mean programs,3,21,100.0
+mean programs,3,22,4.276889169996044
+mean programs,3,23,0.0
+mean programs,4,0,0.0
+mean programs,4,1,2.42992298629696
+mean programs,4,2,0.0
+mean programs,4,3,2.1919428210345426
+mean programs,4,4,0.9964925522224901
+mean programs,4,5,0.0
+mean programs,4,6,73.03949063094079
+mean programs,4,7,78.87197084619457
+mean programs,4,8,75.62288870869916
+mean programs,4,9,85.00705112840082
+mean programs,4,10,80.72042684249962
+mean programs,4,11,83.91042261279948
+mean programs,4,12,0.6731096767222909
+mean programs,4,13,1.3145055854251533
+mean programs,4,14,0.0
+mean programs,4,15,3.340237132860723
+mean programs,4,16,98.92349137153512
+mean programs,4,17,88.45156222241229
+mean programs,4,18,0.0
+mean programs,4,19,0.0
+mean programs,4,20,0.0
+mean programs,4,21,0.0
+mean programs,4,22,55.69096821984084
+mean programs,4,23,0.0
+mean programs,5,0,7.194367969213293
+mean programs,5,1,0.0010082147756210948
+mean programs,5,2,1.6195598881571416
+mean programs,5,3,4.760109339999008
+mean programs,5,4,0.0
+mean programs,5,5,7.183682700444692
+mean programs,5,6,76.83652893739944
+mean programs,5,7,75.95836149056939
+mean programs,5,8,78.16866490574874
+mean programs,5,9,79.42641304016432
+mean programs,5,10,72.99340899950475
+mean programs,5,11,79.82452607935578
+mean programs,5,12,0.0
+mean programs,5,13,6.960692002727494
+mean programs,5,14,0.0
+mean programs,5,15,0.0
+mean programs,5,16,85.45830940858214
+mean programs,5,17,88.07784762895902
+mean programs,5,18,0.0
+mean programs,5,19,0.0
+mean programs,5,20,0.0
+mean programs,5,21,0.0
+mean programs,5,22,97.39608126102179
+mean programs,5,23,4.696065518391606
+mean programs,6,0,5.6893518712276245
+mean programs,6,1,0.08010601799944812
+mean programs,6,2,2.367997860272639
+mean programs,6,3,0.0
+mean programs,6,4,3.187088547163074
+mean programs,6,5,0.0
+mean programs,6,6,82.4233415797542
+mean programs,6,7,88.0017806579683
+mean programs,6,8,68.59571121827818
+mean programs,6,9,81.30474089526714
+mean programs,6,10,74.50440468416069
+mean programs,6,11,82.96098345702244
+mean programs,6,12,0.0
+mean programs,6,13,0.0
+mean programs,6,14,1.0136687788018692
+mean programs,6,15,3.067546932176861
+mean programs,6,16,0.37397044668286034
+mean programs,6,17,0.0
+mean programs,6,18,87.23233891142296
+mean programs,6,19,94.4225144562469
+mean programs,6,20,0.0
+mean programs,6,21,0.0
+mean programs,6,22,4.218313541348459
+mean programs,6,23,57.081242398567376
+mean programs,7,0,4.367077726259734
+mean programs,7,1,0.0
+mean programs,7,2,4.140782592133049
+mean programs,7,3,0.0
+mean programs,7,4,2.8499990543272973
+mean programs,7,5,0.0
+mean programs,7,6,83.37175852460074
+mean programs,7,7,85.02822058208196
+mean programs,7,8,76.32004923995736
+mean programs,7,9,79.74385260250628
+mean programs,7,10,80.19477313227999
+mean programs,7,11,85.94832408920314
+mean programs,7,12,3.552790456848908
+mean programs,7,13,0.0
+mean programs,7,14,2.2880413035427862
+mean programs,7,15,3.7254460468956934
+mean programs,7,16,10.619029479638716
+mean programs,7,17,0.0
+mean programs,7,18,87.31823850033005
+mean programs,7,19,96.66685594043668
+mean programs,7,20,0.0
+mean programs,7,21,0.0
+mean programs,7,22,2.585410976901489
+mean programs,7,23,100.0
+intermittent markers,0,0,46.656597563122226
+intermittent markers,0,1,52.70063586146031
+intermittent markers,0,2,50.58477634714974
+intermittent markers,0,3,57.59374517009367
+intermittent markers,0,4,0.0
+intermittent markers,0,5,4.951236559840335
+intermittent markers,0,6,0.0
+intermittent markers,0,7,0.0
+intermittent markers,0,8,0.0
+intermittent markers,0,9,100.0
+intermittent markers,0,10,100.0
+intermittent markers,0,11,96.24123434353216
+intermittent markers,0,12,3.409838818399677
+intermittent markers,0,13,3.8531563821380734
+intermittent markers,0,14,0.0
+intermittent markers,0,15,0.0
+intermittent markers,1,0,49.03098377288722
+intermittent markers,1,1,41.525037970055585
+intermittent markers,1,2,50.94371504062308
+intermittent markers,1,3,51.1728896461364
+intermittent markers,1,4,0.0
+intermittent markers,1,5,3.712231249375337
+intermittent markers,1,6,0.0
+intermittent markers,1,7,0.0
+intermittent markers,1,8,0.0
+intermittent markers,1,9,9.937549159944602
+intermittent markers,1,10,0.0
+intermittent markers,1,11,2.81315127603131
+intermittent markers,1,12,4.710616387944816
+intermittent markers,1,13,1.888627820199335
+intermittent markers,1,14,5.909039721766947
+intermittent markers,1,15,0.0
+intermittent markers,2,0,38.598706988439055
+intermittent markers,2,1,53.834089444851315
+intermittent markers,2,2,44.02085917664455
+intermittent markers,2,3,48.368000617270326
+intermittent markers,2,4,0.0
+intermittent markers,2,5,5.2617092847476545
+intermittent markers,2,6,4.325751174337107
+intermittent markers,2,7,0.0
+intermittent markers,2,8,4.5174592230483
+intermittent markers,2,9,100.0
+intermittent markers,2,10,99.30305584720126
+intermittent markers,2,11,100.0
+intermittent markers,2,12,0.0
+intermittent markers,2,13,3.075026319054842
+intermittent markers,2,14,1.5517378522154117
+intermittent markers,2,15,0.0
+intermittent markers,3,0,55.03127872907778
+intermittent markers,3,1,46.94262192618087
+intermittent markers,3,2,51.43466821533727
+intermittent markers,3,3,52.11077685626157
+intermittent markers,3,4,7.394035299182653
+intermittent markers,3,5,0.0
+intermittent markers,3,6,8.715412231552033
+intermittent markers,3,7,0.8808247581121232
+intermittent markers,3,8,0.0
+intermittent markers,3,9,96.63763624530695
+intermittent markers,3,10,100.0
+intermittent markers,3,11,100.0
+intermittent markers,3,12,0.0
+intermittent markers,3,13,0.0
+intermittent markers,3,14,0.0
+intermittent markers,3,15,0.0
+intermittent markers,4,0,55.45151195863605
+intermittent markers,4,1,56.87769148985089
+intermittent markers,4,2,54.342798119337544
+intermittent markers,4,3,51.78934445015532
+intermittent markers,4,4,0.0
+intermittent markers,4,5,0.2724160546012283
+intermittent markers,4,6,4.423535030142729
+intermittent markers,4,7,10.654861168616565
+intermittent markers,4,8,4.564496026508968
+intermittent markers,4,9,0.0
+intermittent markers,4,10,0.1901253788544388
+intermittent markers,4,11,0.0
+intermittent markers,4,12,0.0
+intermittent markers,4,13,0.0
+intermittent markers,4,14,0.9780734610255793
+intermittent markers,4,15,9.179507933387821
+intermittent markers,5,0,50.260162349766965
+intermittent markers,5,1,56.78679037481717
+intermittent markers,5,2,58.83744540562369
+intermittent markers,5,3,50.394039351298524
+intermittent markers,5,4,8.038994438081193
+intermittent markers,5,5,3.5746770228444165
+intermittent markers,5,6,0.0
+intermittent markers,5,7,1.3259001242443904
+intermittent markers,5,8,0.11438909022465336
+intermittent markers,5,9,0.0
+intermittent markers,5,10,0.0
+intermittent markers,5,11,0.7210465173649454
+intermittent markers,5,12,2.170905702411084
+intermittent markers,5,13,0.0
+intermittent markers,5,14,0.0
+intermittent markers,5,15,0.0
+intermittent markers,6,0,1.3039774964010404
+intermittent markers,6,1,3.117997378906922
+intermittent markers,6,2,0.819774191799034
+intermittent markers,6,3,1.4292657595937155
+intermittent markers,6,4,52.949715517798325
+intermittent markers,6,5,46.674495778915
+intermittent markers,6,6,48.804755703377054
+intermittent markers,6,7,52.554610219078924
+intermittent markers,6,8,5.009428673645715
+intermittent markers,6,9,1.974607006726263
+intermittent markers,6,10,12.76429711177597
+intermittent markers,6,11,0.0
+intermittent markers,6,12,4.998302146774231
+intermittent markers,6,13,6.333638391250415
+intermittent markers,6,14,0.0
+intermittent markers,6,15,0.0
+intermittent markers,7,0,0.0
+intermittent markers,7,1,0.8113849991458552
+intermittent markers,7,2,5.551459772694145
+intermittent markers,7,3,1.3583419942770882
+intermittent markers,7,4,50.86428037684877
+intermittent markers,7,5,48.10393058493647
+intermittent markers,7,6,52.80514866396785
+intermittent markers,7,7,39.32084474278139
+intermittent markers,7,8,1.1618662568735845
+intermittent markers,7,9,0.14063154776480177
+intermittent markers,7,10,0.0
+intermittent markers,7,11,10.877989620719308
+intermittent markers,7,12,0.0
+intermittent markers,7,13,94.6123975157617
+intermittent markers,7,14,93.99568446223587
+intermittent markers,7,15,100.0
+intermittent markers,8,0,0.0
+intermittent markers,8,1,3.343282064821065
+intermittent markers,8,2,2.9375507626062567
+intermittent markers,8,3,1.298352055240702
+intermittent markers,8,4,43.46210546671544
+intermittent markers,8,5,46.9394681100609
+intermittent markers,8,6,58.365574850170375
+intermittent markers,8,7,43.54622800308691
+intermittent markers,8,8,0.0
+intermittent markers,8,9,0.0
+intermittent markers,8,10,4.044950360186861
+intermittent markers,8,11,1.258195953024345
+intermittent markers,8,12,3.710220796476692
+intermittent markers,8,13,0.0
+intermittent markers,8,14,4.7238829695800595
+intermittent markers,8,15,2.845144082894111
+intermittent markers,9,0,0.0
+intermittent markers,9,1,7.699581039536353
+intermittent markers,9,2,11.461989300876288
+intermittent markers,9,3,0.0
+intermittent markers,9,4,50.27826408308351
+intermittent markers,9,5,56.98711291553773
+intermittent markers,9,6,42.59379885286399
+intermittent markers,9,7,40.05069840465125
+intermittent markers,9,8,0.0
+intermittent markers,9,9,0.0
+intermittent markers,9,10,0.0
+intermittent markers,9,11,3.03673586921298
+intermittent markers,9,12,1.3426818598152979
+intermittent markers,9,13,93.76961367665469
+intermittent markers,9,14,100.0
+intermittent markers,9,15,100.0
+intermittent markers,10,0,5.985271395351416
+intermittent markers,10,1,4.955537238417713
+intermittent markers,10,2,0.10088964260684928
+intermittent markers,10,3,4.918156973222756
+intermittent markers,10,4,45.16933590015212
+intermittent markers,10,5,53.75507318501527
+intermittent markers,10,6,49.56375790259427
+intermittent markers,10,7,55.65452848939725
+intermittent markers,10,8,2.3300527562893336
+intermittent markers,10,9,0.0
+intermittent markers,10,10,0.6399647673675511
+intermittent markers,10,11,6.09110734905893
+intermittent markers,10,12,0.0
+intermittent markers,10,13,97.20430060907667
+intermittent markers,10,14,96.15663495806129
+intermittent markers,10,15,92.5217702977712
+intermittent markers,11,0,4.806341376348481
+intermittent markers,11,1,6.5549865149301345
+intermittent markers,11,2,4.000216035285132
+intermittent markers,11,3,1.2128515771863804
+intermittent markers,11,4,49.73984307842771
+intermittent markers,11,5,51.196901502623284
+intermittent markers,11,6,46.342220414544606
+intermittent markers,11,7,54.46922800225836
+intermittent markers,11,8,5.227461620191927
+intermittent markers,11,9,4.662717670019535
+intermittent markers,11,10,0.0
+intermittent markers,11,11,0.3920217097340132
+intermittent markers,11,12,0.0
+intermittent markers,11,13,8.94287393983668
+intermittent markers,11,14,0.8984810096128057
+intermittent markers,11,15,0.0
+"signed covariance, class 1",0,0,0.39850565083107337
+"signed covariance, class 1",0,1,0.7964410632269973
+"signed covariance, class 1",1,0,1.882266249070986
+"signed covariance, class 1",1,1,0.6213522879923757
+"signed covariance, class 1",2,0,0.6851757162225667
+"signed covariance, class 1",2,1,0.47412545618921265
+"signed covariance, class 1",3,0,0.8794797100462112
+"signed covariance, class 1",3,1,-0.20704900613535704
+"signed covariance, class 1",4,0,0.036061266848903324
+"signed covariance, class 1",4,1,0.11302350158162358
+"signed covariance, class 1",5,0,-1.971389486185183
+"signed covariance, class 1",5,1,-2.012051289166143
+"signed covariance, class 1",6,0,-1.8102577540529359
+"signed covariance, class 1",6,1,-2.477278541586695
+"signed covariance, class 1",7,0,-1.2459477747358843
+"signed covariance, class 1",7,1,-1.0137396230554607
+"signed covariance, class 1",8,0,-0.12683203703972695
+"signed covariance, class 1",8,1,0.7100251776148079
+"signed covariance, class 1",9,0,0.30999849649131295
+"signed covariance, class 1",9,1,0.3124999120260892
+"signed covariance, class 1",10,0,0.6894141521395216
+"signed covariance, class 1",10,1,1.1088081970206498
+"signed covariance, class 1",11,0,-0.3404580427647237
+"signed covariance, class 1",11,1,-0.32156631732602414
+"signed covariance, class 1",12,0,0.9569292584110887
+"signed covariance, class 1",12,1,-0.1575260030235177
+"signed covariance, class 1",13,0,-0.2797487583796223
+"signed covariance, class 1",13,1,-0.017068873841874943
+"signed covariance, class 1",14,0,-0.7044895153470392
+"signed covariance, class 1",14,1,-0.7870417761104792
+"signed covariance, class 1",15,0,0.8516417154449
+"signed covariance, class 1",15,1,0.06595724067536934
+"signed covariance, class 1",16,0,-0.9144449831041731
+"signed covariance, class 1",16,1,-0.42410173237314397
+"signed covariance, class 1",17,0,-2.729084930821099
+"signed covariance, class 1",17,1,-2.1906362867437124
+"signed covariance, class 1",18,0,-1.0599567589478986
+"signed covariance, class 1",18,1,-1.1373975834288927
+"signed covariance, class 1",19,0,0.09415954550289732
+"signed covariance, class 1",19,1,0.4706668551084059
+"signed covariance, class 1",20,0,-3.080177759049658
+"signed covariance, class 1",20,1,-3.010583480699074
+"signed covariance, class 1",21,0,-0.35713804617857653
+"signed covariance, class 1",21,1,-0.014022786818746524
+"signed covariance, class 1",22,0,-0.3320903587630098
+"signed covariance, class 1",22,1,-0.7054840161080433
+"signed covariance, class 1",23,0,-1.4264559689692793
+"signed covariance, class 1",23,1,-0.9722079308561519
+"signed covariance, class 1",24,0,-1.4825034645978075
+"signed covariance, class 1",24,1,-1.7554645199553311
+"signed covariance, class 1",25,0,-0.46246194809927543
+"signed covariance, class 1",25,1,0.2770420354751161
+"signed covariance, class 1",26,0,-0.547100169634812
+"signed covariance, class 1",26,1,-0.3505967691824332
+"signed covariance, class 1",27,0,1.259918509391637
+"signed covariance, class 1",27,1,1.7157245351797918
+"signed covariance, class 1",28,0,0.37486304513279944
+"signed covariance, class 1",28,1,-0.05146710152105283
+"signed covariance, class 1",29,0,-1.5808554455055794
+"signed covariance, class 1",29,1,-1.55797319651513
+"signed covariance, class 1",30,0,-0.8546514698367423
+"signed covariance, class 1",30,1,-0.34860459002957056
+"signed covariance, class 1",31,0,0.7051415271220325
+"signed covariance, class 1",31,1,-0.6353024186854684
+"signed covariance, class 1",32,0,1.8959767689579035
+"signed covariance, class 1",32,1,1.1315243690229542
+"signed covariance, class 1",33,0,0.3864994937442246
+"signed covariance, class 1",33,1,0.7934541982093446
+"signed covariance, class 1",34,0,0.3107125446594851
+"signed covariance, class 1",34,1,0.4734048587130309
+"signed covariance, class 1",35,0,1.8607524641720066
+"signed covariance, class 1",35,1,2.022085798634219
+"signed covariance, class 1",36,0,-0.022671444019016034
+"signed covariance, class 1",36,1,-0.15866312660428944
+"signed covariance, class 1",37,0,-0.30910095833473333
+"signed covariance, class 1",37,1,-0.00893609286311886
+"signed covariance, class 1",38,0,-1.4132487822916682
+"signed covariance, class 1",38,1,-1.530141386545488
+"signed covariance, class 1",39,0,-0.513016082227706
+"signed covariance, class 1",39,1,-1.0534458353236287
+"signed covariance, class 1",40,0,2.178712742598153
+"signed covariance, class 1",40,1,1.089248093035951
+"signed covariance, class 1",41,0,-1.421741392488717
+"signed covariance, class 1",41,1,-1.4567494905791003
+"signed covariance, class 1",42,0,0.011191706813249526
+"signed covariance, class 1",42,1,-0.23751068929976324
+"signed covariance, class 1",43,0,-1.4083274279523157
+"signed covariance, class 1",43,1,-1.4802981426779884
+"signed covariance, class 2",0,0,0.12847574805175782
+"signed covariance, class 2",0,1,-1.7061666227930659
+"signed covariance, class 2",1,0,0.8876472034521211
+"signed covariance, class 2",1,1,-1.6538717429507468
+"signed covariance, class 2",2,0,-0.24364931981318796
+"signed covariance, class 2",2,1,-0.032582698295845036
+"signed covariance, class 2",3,0,0.730347270299497
+"signed covariance, class 2",3,1,-0.4916376973356743
+"signed covariance, class 2",4,0,0.7208438255088383
+"signed covariance, class 2",4,1,-0.8731739329536832
+"signed covariance, class 2",5,0,0.44702481610691414
+"signed covariance, class 2",5,1,-0.7745748338486937
+"signed covariance, class 2",6,0,1.7162479994159527
+"signed covariance, class 2",6,1,-2.4976237994217962
+"signed covariance, class 2",7,0,0.7788375539980553
+"signed covariance, class 2",7,1,0.24766264664082105
+"signed covariance, class 2",8,0,-0.30495956613431624
+"signed covariance, class 2",8,1,-0.23628444454594832
+"signed covariance, class 2",9,0,-0.6808235484921149
+"signed covariance, class 2",9,1,1.33622850318289
+"signed covariance, class 2",10,0,-0.8453063475043491
+"signed covariance, class 2",10,1,1.420819058025793
+"signed covariance, class 2",11,0,0.47586743763501194
+"signed covariance, class 2",11,1,-0.28121924233434026
+"signed covariance, class 2",12,0,-0.32372181425016844
+"signed covariance, class 2",12,1,0.01748930983443797
+"signed covariance, class 2",13,0,2.729167039004296
+"signed covariance, class 2",13,1,-2.260294994121633
+"signed covariance, class 2",14,0,1.842447605618157
+"signed covariance, class 2",14,1,-2.084949353093143
+"signed covariance, class 2",15,0,-0.21452399950632314
+"signed covariance, class 2",15,1,0.29967395659447055
+"signed covariance, class 2",16,0,-0.32913125416298955
+"signed covariance, class 2",16,1,0.28109003257085635
+"signed covariance, class 2",17,0,1.6901765533164228
+"signed covariance, class 2",17,1,-1.197264349742242
+"signed covariance, class 2",18,0,-1.8833597813049865
+"signed covariance, class 2",18,1,2.02855239599894
+"signed covariance, class 2",19,0,-0.4515510593051083
+"signed covariance, class 2",19,1,1.1635957197451223
+"signed covariance, class 2",20,0,0.950756950995372
+"signed covariance, class 2",20,1,-0.9828855338785604
+"signed covariance, class 2",21,0,-0.9120975709189635
+"signed covariance, class 2",21,1,1.244807723272796
+"signed covariance, class 2",22,0,-0.47682997309348574
+"signed covariance, class 2",22,1,0.049054165846457554
+"signed covariance, class 2",23,0,-0.35114116609468765
+"signed covariance, class 2",23,1,-0.104084235204083
+"signed covariance, class 2",24,0,0.6608084965065637
+"signed covariance, class 2",24,1,-0.8398126179242982
+"signed covariance, class 2",25,0,0.1375268848231289
+"signed covariance, class 2",25,1,-0.5587823972050071
+"signed covariance, class 2",26,0,0.40208741028813405
+"signed covariance, class 2",26,1,0.09934464450568214
+"signed covariance, class 2",27,0,0.5952837251833398
+"signed covariance, class 2",27,1,-0.09053265409806255
+"signed covariance, class 2",28,0,0.029938228177132754
+"signed covariance, class 2",28,1,0.5470927922171627
+"signed covariance, class 2",29,0,1.1105661982486714
+"signed covariance, class 2",29,1,-0.9553664166802247
+"signed covariance, class 2",30,0,-0.7289588711056352
+"signed covariance, class 2",30,1,0.7430867586790649
+"signed covariance, class 2",31,0,-1.4361214956266375
+"signed covariance, class 2",31,1,0.960411121912611
+"signed covariance, class 2",32,0,-1.7768718048124446
+"signed covariance, class 2",32,1,0.9924084725581906
+"signed covariance, class 2",33,0,-1.621009778962458
+"signed covariance, class 2",33,1,1.5790164798572897
+"signed covariance, class 2",34,0,-0.5505157295475742
+"signed covariance, class 2",34,1,0.5887062702078791
+"signed covariance, class 2",35,0,1.0300468932563196
+"signed covariance, class 2",35,1,-1.3736958285438468
+"signed covariance, class 2",36,0,0.17416675737197657
+"signed covariance, class 2",36,1,0.115357866224793
+"signed covariance, class 2",37,0,-0.5985466095353628
+"signed covariance, class 2",37,1,-0.27501268606481954
+"signed covariance, class 2",38,0,-1.0698555930156628
+"signed covariance, class 2",38,1,0.8288279362072731
+"signed covariance, class 2",39,0,-0.5288856513305837
+"signed covariance, class 2",39,1,0.16591157692901304
+"signed covariance, class 2",40,0,-0.4036663853964377
+"signed covariance, class 2",40,1,0.10494213028671459
+"signed covariance, class 2",41,0,-0.5650993908991825
+"signed covariance, class 2",41,1,-0.007221507587035159
+"signed covariance, class 2",42,0,-1.4325443207427366
+"signed covariance, class 2",42,1,1.6462850137891791
+"signed covariance, class 2",43,0,-0.4758078211222693
+"signed covariance, class 2",43,1,0.659113343376034

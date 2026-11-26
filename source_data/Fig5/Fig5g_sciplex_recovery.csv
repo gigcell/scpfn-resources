@@ -1,0 +1,61 @@
+line,drug,mechanism,method,ap
+A549,CUDC-101,HDAC,scpfn_ovr,0.0233589
+A549,CUDC-101,HDAC,k2b_ovr,0.0172358
+A549,CUDC-101,HDAC,support_wilcoxon,0.00364268
+A549,CUDC-101,HDAC,mean_expression,0.0483615
+A549,CUDC-101,HDAC,random_genes,0.000883288
+A549,"Luminespib (AUY-922, NVP-AUY922)",HSP90,scpfn_ovr,0.0704084
+A549,"Luminespib (AUY-922, NVP-AUY922)",HSP90,k2b_ovr,0.0186766
+A549,"Luminespib (AUY-922, NVP-AUY922)",HSP90,support_wilcoxon,0.00748425
+A549,"Luminespib (AUY-922, NVP-AUY922)",HSP90,mean_expression,0.0560034
+A549,"Luminespib (AUY-922, NVP-AUY922)",HSP90,random_genes,0.00312095
+A549,Entinostat (MS-275),HDAC,scpfn_ovr,0.113229
+A549,Entinostat (MS-275),HDAC,k2b_ovr,0.0133287
+A549,Entinostat (MS-275),HDAC,support_wilcoxon,0.0315772
+A549,Entinostat (MS-275),HDAC,mean_expression,0.0956012
+A549,Entinostat (MS-275),HDAC,random_genes,0.00571193
+A549,Epothilone A,Microtubule Associated,scpfn_ovr,0.131106
+A549,Epothilone A,Microtubule Associated,k2b_ovr,0.0933506
+A549,Epothilone A,Microtubule Associated,support_wilcoxon,0.0121418
+A549,Epothilone A,Microtubule Associated,mean_expression,0.185289
+A549,Epothilone A,Microtubule Associated,random_genes,0.00588859
+K562,Tucidinostat (Chidamide),HDAC,scpfn_ovr,0.0308207
+K562,Tucidinostat (Chidamide),HDAC,k2b_ovr,0.0191153
+K562,Tucidinostat (Chidamide),HDAC,support_wilcoxon,0.00332152
+K562,Tucidinostat (Chidamide),HDAC,mean_expression,0.0233099
+K562,Tucidinostat (Chidamide),HDAC,random_genes,0.00187788
+K562,Hesperadin,Aurora kinase,scpfn_ovr,0.0358226
+K562,Hesperadin,Aurora kinase,k2b_ovr,0.0527122
+K562,Hesperadin,Aurora kinase,support_wilcoxon,0.0330455
+K562,Hesperadin,Aurora kinase,mean_expression,0.0594697
+K562,Hesperadin,Aurora kinase,random_genes,0.00335742
+K562,"Luminespib (AUY-922, NVP-AUY922)",HSP90,scpfn_ovr,0.27146
+K562,"Luminespib (AUY-922, NVP-AUY922)",HSP90,k2b_ovr,0.150885
+K562,"Luminespib (AUY-922, NVP-AUY922)",HSP90,support_wilcoxon,0.112558
+K562,"Luminespib (AUY-922, NVP-AUY922)",HSP90,mean_expression,0.0893475
+K562,"Luminespib (AUY-922, NVP-AUY922)",HSP90,random_genes,0.00569055
+MCF7,AR-42,HDAC,scpfn_ovr,0.0940154
+MCF7,AR-42,HDAC,k2b_ovr,0.0386463
+MCF7,AR-42,HDAC,support_wilcoxon,0.0481286
+MCF7,AR-42,HDAC,mean_expression,0.111953
+MCF7,AR-42,HDAC,random_genes,0.00435882
+MCF7,M344,HDAC,scpfn_ovr,0.100078
+MCF7,M344,HDAC,k2b_ovr,0.0320727
+MCF7,M344,HDAC,support_wilcoxon,0.0538933
+MCF7,M344,HDAC,mean_expression,0.0746945
+MCF7,M344,HDAC,random_genes,0.00435882
+MCF7,UNC0379,Histone methyltransferase,scpfn_ovr,0.139669
+MCF7,UNC0379,Histone methyltransferase,k2b_ovr,0.0199162
+MCF7,UNC0379,Histone methyltransferase,support_wilcoxon,0.0111531
+MCF7,UNC0379,Histone methyltransferase,mean_expression,0.0395345
+MCF7,UNC0379,Histone methyltransferase,random_genes,0.000566646
+MCF7,Tacedinaline (CI994),HDAC,scpfn_ovr,0.174308
+MCF7,Tacedinaline (CI994),HDAC,k2b_ovr,0.0445085
+MCF7,Tacedinaline (CI994),HDAC,support_wilcoxon,0.0893864
+MCF7,Tacedinaline (CI994),HDAC,mean_expression,0.0766417
+MCF7,Tacedinaline (CI994),HDAC,random_genes,0.00435882
+MCF7,Tanespimycin (17-AAG),HSP90,scpfn_ovr,0.256355
+MCF7,Tanespimycin (17-AAG),HSP90,k2b_ovr,0.152971
+MCF7,Tanespimycin (17-AAG),HSP90,support_wilcoxon,0.122176
+MCF7,Tanespimycin (17-AAG),HSP90,mean_expression,0.0672341
+MCF7,Tanespimycin (17-AAG),HSP90,random_genes,0.00435882

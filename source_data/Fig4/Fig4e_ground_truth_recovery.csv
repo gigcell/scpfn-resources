@@ -1,0 +1,41 @@
+family,universe,model,method,label,mean_ap,random_ap
+isg,all,G1v2p,dsloo_corrected_margin,"scPFN, one sweep",0.1109251068395256,0.006048643830383293
+isg,fm_genes,G1v2p,dsloo_corrected_margin,"scPFN, one sweep",0.5446188590639718,0.5164416344136851
+isg,all,tabpfn35,exact_query_gene_deletion_margin,TabPFN-3.5,0.07703473033300369,0.006048643830383293
+isg,fm_genes,tabpfn35,exact_query_gene_deletion_margin,TabPFN-3.5,0.5086761528374394,0.5164416344136851
+isg,all,tabpfn35,kernelshap_margin,TabPFN-3.5,0.06975582537412481,0.006048643830383293
+isg,fm_genes,tabpfn35,kernelshap_margin,TabPFN-3.5,0.5027633029143229,0.5164416344136851
+isg,all,tabpfn35,permutation_margin,TabPFN-3.5,0.08415607000775376,0.006048643830383293
+isg,fm_genes,tabpfn35,permutation_margin,TabPFN-3.5,0.5158768488393956,0.5164416344136851
+isg,all,k2b_l40k,exact_query_gene_deletion_margin,Kumo-L + scPrior,0.08629939576148513,0.006048643830383293
+isg,fm_genes,k2b_l40k,exact_query_gene_deletion_margin,Kumo-L + scPrior,0.5165321603591568,0.5164416344136851
+isg,all,k2b_l40k,kernelshap_margin,Kumo-L + scPrior,0.08165093251579027,0.006048643830383293
+isg,fm_genes,k2b_l40k,kernelshap_margin,Kumo-L + scPrior,0.5121457379114795,0.5164416344136851
+isg,all,k2b_l40k,permutation_margin,Kumo-L + scPrior,0.0949994800793671,0.006048643830383293
+isg,fm_genes,k2b_l40k,permutation_margin,Kumo-L + scPrior,0.5254563267991852,0.5164416344136851
+isg,fm_genes,tf_sapiens,insilico_deletion_margin,TranscriptFormer Sapiens,0.5964404154539997,0.5164416344136851
+isg,fm_genes,scgpt,insilico_deletion_margin,scGPT,0.5342224457021969,0.5164416344136851
+isg,fm_genes,geneformer_v2,insilico_deletion_margin,Geneformer V2,0.5560288502481325,0.5164416344136851
+isg,fm_genes,uce_33l,insilico_deletion_margin,UCE,0.5327527236034937,0.5164416344136851
+isg,all,de,support_wilcoxon_max_abs_z,"Differential expression, support cells",0.15122490456386203,0.006048643830383293
+isg,fm_genes,de,support_wilcoxon_max_abs_z,"Differential expression, support cells",0.5763968702706621,0.5164416344136851
+sex,all,G1v2p,dsloo_corrected_margin,"scPFN, one sweep",0.12606990489148234,0.00038111512758088863
+sex,fm_genes,G1v2p,dsloo_corrected_margin,"scPFN, one sweep",0.20178183113286102,0.08029353092049016
+sex,all,tabpfn35,exact_query_gene_deletion_margin,TabPFN-3.5,0.06102048001850522,0.00038111512758088863
+sex,fm_genes,tabpfn35,exact_query_gene_deletion_margin,TabPFN-3.5,0.13347423242780512,0.08029353092049016
+sex,all,tabpfn35,kernelshap_margin,TabPFN-3.5,0.06193947670447952,0.00038111512758088863
+sex,fm_genes,tabpfn35,kernelshap_margin,TabPFN-3.5,0.1319618648754208,0.08029353092049016
+sex,all,tabpfn35,permutation_margin,TabPFN-3.5,0.07375414433975881,0.00038111512758088863
+sex,fm_genes,tabpfn35,permutation_margin,TabPFN-3.5,0.1480581601176578,0.08029353092049016
+sex,all,k2b_l40k,exact_query_gene_deletion_margin,Kumo-L + scPrior,0.0689116102939775,0.00038111512758088863
+sex,fm_genes,k2b_l40k,exact_query_gene_deletion_margin,Kumo-L + scPrior,0.13782253619903895,0.08029353092049016
+sex,all,k2b_l40k,kernelshap_margin,Kumo-L + scPrior,0.07849396054038914,0.00038111512758088863
+sex,fm_genes,k2b_l40k,kernelshap_margin,Kumo-L + scPrior,0.14576470029448085,0.08029353092049016
+sex,all,k2b_l40k,permutation_margin,Kumo-L + scPrior,0.07710646458295872,0.00038111512758088863
+sex,fm_genes,k2b_l40k,permutation_margin,Kumo-L + scPrior,0.1460901019666047,0.08029353092049016
+sex,fm_genes,tf_sapiens,insilico_deletion_margin,TranscriptFormer Sapiens,0.23026659494952084,0.08029353092049016
+sex,fm_genes,scgpt,insilico_deletion_margin,scGPT,0.06268294020774401,0.08029353092049016
+sex,fm_genes,geneformer_v2,insilico_deletion_margin,Geneformer V2,0.08587204019010547,0.08029353092049016
+sex,fm_genes,uce_33l,insilico_deletion_margin,UCE,0.07217167871557403,0.08029353092049016
+sex,all,de,support_wilcoxon_max_abs_z,"Differential expression, support cells",0.1415202436690549,0.00038111512758088863
+sex,fm_genes,de,support_wilcoxon_max_abs_z,"Differential expression, support cells",0.21195494269299628,0.08029353092049016

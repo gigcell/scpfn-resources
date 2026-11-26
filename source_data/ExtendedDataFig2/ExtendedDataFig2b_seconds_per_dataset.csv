@@ -1,0 +1,15 @@
+tool,version,size,ncells,ngenes,seconds,max_rss_GB,measured_or_extrapolated,repeats_ok,repeats_capped,note
+SERGIO,SERGIO@a6190b7 (+ NumPy alias patch),2700 cells x 100 genes,2700,100,44.43,0.267,measured,3,0,repository GRN DS1 (100 genes)
+SERGIO,SERGIO@a6190b7 (+ NumPy alias patch),2700 cells x 1200 genes,2700,1200,861.09,2.204,measured,3,0,repository GRN DS3 (1200 genes)
+SERGIO,SERGIO@a6190b7 (+ NumPy alias patch),16384 cells x 100 genes,16384,100,270.22,1.153,measured,3,0,repository GRN DS1 (100 genes)
+SERGIO,SERGIO@a6190b7 (+ NumPy alias patch),16384 cells x 1200 genes,16384,1200,5131.0,12.814,measured,3,0,repository GRN DS3 (1200 genes)
+SERGIO,SERGIO@a6190b7 (+ NumPy alias patch),16384 cells x 8192 genes,16384,8192,49943.21,,"extrapolated (genes 1,200 -> 8,192)",0,0,"genes power law (exponent 1.18) from DS1/DS3 at 16384 cells; SERGIO ships no 8,192-gene GRN, so this size cannot be run out of the box"
+Splat,splatter 1.34.0,4096 cells x 8192 genes,4096,8192,13.6,2.6,measured,3,0,
+Splat,splatter 1.34.0,16384 cells x 8192 genes,16384,8192,43.2,8.501,measured,3,0,
+SymSim,SymSim@76a674b407ce,1024 cells x 8192 genes,1024,8192,531.75,3.072,measured,3,0,
+SymSim,SymSim@76a674b407ce,4096 cells x 8192 genes,4096,8192,2080.64,9.787,measured,3,0,
+SymSim,SymSim@76a674b407ce,16384 cells x 8192 genes,16384,8192,8141.17,,extrapolated,0,0,"power law in cells fitted on [1024, 4096] (exponent 0.98)"
+scPrior,scPrior (this work),16384 cells x 8192 genes,16384,8192,40.8,1.876,measured,3,0,time to generate one dataset in a running process; the first dataset of a fresh process took a median of 41.4 s
+scDesign3 (fit + simulate),scDesign3 1.8.0,16384 cells x 2048 genes,16384,2048,2413.79,7.738,measured,3,0,"reference 4,096 cells x 2048 genes (held-out atlas fb5eeccf-3c2a-473c-b6e3-7a1dda18d42d); fit median 2354.9 s + simulation of 16,384 cells median 59.4 s"
+scDesign3 (fit + simulate),scDesign3 1.8.0,16384 cells x 8192 genes,16384,8192,9655.15,,"extrapolated (lower bound, linear in genes)",0,0,"8,192 genes capped or failed; marginal fits are per gene (linear), the copula grows faster"
+splatPop,splatter 1.34.0,16384 cells x 8192 genes,16384,8192,443.85,5.0,measured,3,0,

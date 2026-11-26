@@ -1,0 +1,25 @@
+model,view,label,budget,mean_ba,n_tasks
+tabpfn35,hvg2000,"TabPFN-3.5, 2,000 HVGs (as compared)",1,37.26492981834626,72
+tabpfn35,hvg2000,"TabPFN-3.5, 2,000 HVGs (as compared)",10,80.11804247735773,72
+tabpfn35,hvg2000,"TabPFN-3.5, 2,000 HVGs (as compared)",100,82.73686920220841,43
+tabpfn35,allvar,"TabPFN-3.5, all variable genes",1,38.038563858364355,72
+tabpfn35,allvar,"TabPFN-3.5, all variable genes",10,77.50332233706817,72
+tabpfn35,allvar,"TabPFN-3.5, all variable genes",100,80.25264249032423,43
+tabpfn35,all,"TabPFN-3.5, all genes",1,35.224781072016725,72
+tabpfn35,all,"TabPFN-3.5, all genes",10,73.84165784518139,72
+tabpfn35,all,"TabPFN-3.5, all genes",100,77.9316739365294,43
+tabpfn_wide,all,"TabPFN-Wide, all genes",1,31.4124,72
+tabpfn_wide,all,"TabPFN-Wide, all genes",10,69.8777,72
+tabpfn_wide,all,"TabPFN-Wide, all genes",100,78.7153,43
+geneicl,all_log1pcpm,"GeneICL, all genes",1,27.999,72
+geneicl,all_log1pcpm,"GeneICL, all genes",10,64.0848,72
+geneicl,all_log1pcpm,"GeneICL, all genes",100,74.1332,43
+G1v2p,all,"scPFN, all genes",1,60.60290982556268,72
+G1v2p,all,"scPFN, all genes",10,80.31092590399993,72
+G1v2p,all,"scPFN, all genes",100,82.17341567001411,43
+G1v2p,hvg2000,"scPFN, 2,000 HVGs",1,62.522063344506606,72
+G1v2p,hvg2000,"scPFN, 2,000 HVGs",10,81.48518423105322,72
+G1v2p,hvg2000,"scPFN, 2,000 HVGs",100,82.46705097212772,43
+G1v2p,hvg8192,"scPFN, 8,192 HVGs",1,60.27901329807042,72
+G1v2p,hvg8192,"scPFN, 8,192 HVGs",10,81.53428093929102,72
+G1v2p,hvg8192,"scPFN, 8,192 HVGs",100,83.05696056336181,43

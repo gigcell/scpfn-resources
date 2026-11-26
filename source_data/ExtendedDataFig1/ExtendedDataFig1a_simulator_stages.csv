@@ -1,0 +1,12 @@
+stage,component,specification,full_configuration_only
+experiment design,Layout,"4 studies, 8 donors, 8 cell types, 8,192 genes",False
+experiment design,Cell types,programs on a hierarchy; hidden subtypes,True
+experiment design,Cell states,shared programs with donor-varying usage,True
+experiment design,Donors,"covariates from a vine copula (age, sex, ...)",False
+experiment design,Ageing,stochastic walk of each donor's expression,True
+experiment design,Gene abundance,"lognormal body, a few highly expressed genes",False
+experiment design,Nuisance,"gene-wise shifts by study, batch and donor",False
+cells,Profile,"gene abundance x exp(effects of cell type, state, donor, study and batch), normalized to sum 1",False
+cells,Library size,"study, batch, donor and cell terms add on the log scale",False
+cells,Counts,gamma-Poisson; overdispersion falls with the mean,False
+package only,technical observation effects,"Package only, not in the trained prior: ambient RNA, doublets, dropout, 5-prime and length bias, FFPE decay, plate effects",False

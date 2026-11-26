@@ -1,0 +1,22 @@
+group,method,value
+Target,scpfn_zero,0.00772827
+Target,scpfn_knockin,0.134943
+Target,k2b_exact,0.0167594
+Target,support_wilcoxon,0.119344
+Target,mean_expression,0.00212184
+Target,depletion,0.329599
+Target,random_genes,0.000115479
+Downstream,scpfn_zero,0.20407
+Downstream,scpfn_knockin,0.110808
+Downstream,k2b_exact,0.113827
+Downstream,support_wilcoxon,0.120304
+Downstream,mean_expression,0.132994
+Downstream,depletion,0.268485
+Downstream,random_genes,0.0201149
+"Downstream, target masked",scpfn_zero,0.206644
+"Downstream, target masked",scpfn_knockin,0.11083
+"Downstream, target masked",k2b_exact,0.115244
+"Downstream, target masked",support_wilcoxon,0.120267
+"Downstream, target masked",mean_expression,0.132993
+"Downstream, target masked",depletion,0.268184
+"Downstream, target masked",random_genes,0.0201149

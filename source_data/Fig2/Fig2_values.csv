@@ -1,0 +1,4 @@
+key,value,description
+scpfn_parameters_millions,12.329889,"parameters of scPFN, in millions (legend of panel a, printed with one decimal)"
+full_vs_base_s1_tasks,72,S1 tasks on which the full and the base configuration are compared (title of the first plot of panel d)
+full_vs_base_s3_subset_tasks,20,tasks of the S3 subset on which the full and the base configuration are compared (title of the second plot of panel d)

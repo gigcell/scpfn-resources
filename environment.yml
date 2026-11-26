@@ -1,0 +1,11 @@
+name: scpfn-figures
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - matplotlib==3.11.2
+      - numpy==2.4.6
+      - pandas==3.0.3
+      - pillow==12.3.0

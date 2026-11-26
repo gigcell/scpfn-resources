@@ -1,0 +1,61 @@
+requirement_id,requirement,simulator,glyph,cell_text,drawn,basis
+R1,R1 reference-free,scPrior,✓,✓,✓,documentation and source code
+R1,R1 reference-free,Splat,✓,✓ defaults,✓,documentation and source code
+R1,R1 reference-free,splatPop,✓,✓ via `mockVCF`/`mockGFF`,✓,documentation and source code
+R1,R1 reference-free,scDesign3,✗,✗ fitted to a real reference for every dataset,✗,documentation and source code
+R1,R1 reference-free,SymSim,✓,✓ (bundled kinetic parameters fitted to Zeisel),✓,documentation and source code
+R1,R1 reference-free,SERGIO,◐,◐ needs a user GRN and master-regulator rates; no random-GRN generator shipped,◐,documentation and source code
+R2,R2 hyper-prior,scPrior,✓,✓,✓,documentation and source code
+R2,R2 hyper-prior,Splat,✗,✗ one parameter set per call,✗,documentation and source code
+R2,R2 hyper-prior,splatPop,✗,✗,✗,documentation and source code
+R2,R2 hyper-prior,scDesign3,✗,✗,✗,documentation and source code
+R2,R2 hyper-prior,SymSim,✗,✗ (`BestMatchParams` only fits real data),✗,documentation and source code
+R2,R2 hyper-prior,SERGIO,✗,✗,✗,documentation and source code
+R3,"R3 hierarchy, subtypes, trajectories",scPrior,✓,✓,✓,documentation and source code
+R3,"R3 hierarchy, subtypes, trajectories",Splat,◐,"◐ flat groups, or paths",◐,documentation and source code
+R3,"R3 hierarchy, subtypes, trajectories",splatPop,◐,"◐ flat groups, or paths",◐,documentation and source code
+R3,"R3 hierarchy, subtypes, trajectories",scDesign3,◐,◐ only what the reference has,◐,documentation and source code
+R3,"R3 hierarchy, subtypes, trajectories",SymSim,◐,◐ tree of populations; no hidden subtypes,◐,documentation and source code
+R3,"R3 hierarchy, subtypes, trajectories",SERGIO,◐,◐ flat bins; differentiation graph,◐,documentation and source code
+R4,"R4 mean programs, intermittent markers, covariance-only classes",scPrior,✓,✓,✓,documentation and source code
+R4,"R4 mean programs, intermittent markers, covariance-only classes",Splat,◐,◐ mean DE only,◐,documentation and source code
+R4,"R4 mean programs, intermittent markers, covariance-only classes",splatPop,◐,◐ mean DE only,◐,documentation and source code
+R4,"R4 mean programs, intermittent markers, covariance-only classes",scDesign3,◐,◐ mean via formula; copula correlation copied from the reference,◐,documentation and source code
+R4,"R4 mean programs, intermittent markers, covariance-only classes",SymSim,◐,◐ mean DE via DE-EVFs,◐,documentation and source code
+R4,"R4 mean programs, intermittent markers, covariance-only classes",SERGIO,◐,"◐ GRN-driven means and correlations; types differ in their regulators, so never covariance-only",◐,documentation and source code
+R5,R5 shared programs with donor-varying usage,scPrior,✓,✓,✓,documentation and source code
+R5,R5 shared programs with donor-varying usage,Splat,✗,"✗ ""almost all gene pairs show no correlation"" (ESCO paper)",✗,documentation and source code
+R5,R5 shared programs with donor-varying usage,splatPop,✗,✗ eQTL co-regulation only,✗,documentation and source code
+R5,R5 shared programs with donor-varying usage,scDesign3,◐,◐ reference copula; no donors,◐,documentation and source code
+R5,R5 shared programs with donor-varying usage,SymSim,◐,◐ gene modules; no donors,◐,documentation and source code
+R5,R5 shared programs with donor-varying usage,SERGIO,◐,◐ GRN modules; no donors,◐,documentation and source code
+R6,"R6 donors, covariates, ageing, composition",scPrior,✓,✓,✓,documentation and source code
+R6,"R6 donors, covariates, ageing, composition",Splat,✗,✗,✗,documentation and source code
+R6,"R6 donors, covariates, ageing, composition",splatPop,◐,"◐ donors from mock genotypes (eQTL); categorical cohorts with DE (`condition.prob`, `cde.*`). No sex, age or continuous covariates; every donor gets the same `group.prob`",◐,documentation and source code
+R6,"R6 donors, covariates, ageing, composition",scDesign3,◐,◐ only covariates present in the reference,◐,documentation and source code
+R6,"R6 donors, covariates, ageing, composition",SymSim,✗,✗,✗,documentation and source code
+R6,"R6 donors, covariates, ageing, composition",SERGIO,✗,✗,✗,documentation and source code
+R7,R7 study → batch → donor nuisance,scPrior,✓,✓,✓,documentation and source code
+R7,R7 study → batch → donor nuisance,Splat,◐,◐ batches,◐,documentation and source code
+R7,R7 study → batch → donor nuisance,splatPop,◐,◐ batches are donor pools,◐,documentation and source code
+R7,R7 study → batch → donor nuisance,scDesign3,◐,◐ batch as a covariate,◐,documentation and source code
+R7,R7 study → batch → donor nuisance,SymSim,◐,◐ `DivideBatches`,◐,documentation and source code
+R7,R7 study → batch → donor nuisance,SERGIO,✗,✗,✗,documentation and source code
+R8,R8 UMI gamma–Poisson with mean-dependent dispersion,scPrior,✓,✓,✓,documentation and source code
+R8,R8 UMI gamma–Poisson with mean-dependent dispersion,Splat,✓,"✓ (gamma–Poisson with BCV trend, log-normal library, outlier genes; scPrior borrows Splat's outlier head)",✓,documentation and source code
+R8,R8 UMI gamma–Poisson with mean-dependent dispersion,splatPop,✓,✓ Splat per donor,✓,documentation and source code
+R8,R8 UMI gamma–Poisson with mean-dependent dispersion,scDesign3,✓,✓ NB/ZINB marginals,✓,documentation and source code
+R8,R8 UMI gamma–Poisson with mean-dependent dispersion,SymSim,◐,◐ kinetic beta–Poisson plus capture and PCR,◐,documentation and source code
+R8,R8 UMI gamma–Poisson with mean-dependent dispersion,SERGIO,◐,"◐ Poisson UMI, library size, dropout",◐,documentation and source code
+R9,R9 labels for four task families,scPrior,✓,✓,✓,documentation and source code
+R9,R9 labels for four task families,Splat,◐,"◐ type, batch",◐,documentation and source code
+R9,R9 labels for four task families,splatPop,◐,"◐ type, donor, batch, cohort",◐,documentation and source code
+R9,R9 labels for four task families,scDesign3,◐,◐ reference labels,◐,documentation and source code
+R9,R9 labels for four task families,SymSim,◐,"◐ population, batch",◐,documentation and source code
+R9,R9 labels for four task families,SERGIO,◐,◐ type,◐,documentation and source code
+R10,"R10 throughput at 16,384 × 8,192",scPrior,✓,✓ measured in panel d,✓,measured throughput (panel d): eight one-core workers against the datasets per hour that training consumed
+R10,"R10 throughput at 16,384 × 8,192",Splat,?,? fastest group in three benchmarks; no number at this size,✓,measured throughput (panel d): eight one-core workers against the datasets per hour that training consumed
+R10,"R10 throughput at 16,384 × 8,192",splatPop,?,"? ""2 min"" for 1,000 genes × 500 donors (cells not stated)",✓,measured throughput (panel d): eight one-core workers against the datasets per hour that training consumed
+R10,"R10 throughput at 16,384 × 8,192",scDesign3,✗/?,"✗/? per-gene GAM fits; benchmarks cap it at ≤1,000 genes",✗,measured throughput (panel d): eight one-core workers against the datasets per hour that training consumed
+R10,"R10 throughput at 16,384 × 8,192",SymSim,✗,"✗ 8.6–32.8 min for 500 × 10,000 on one core. Scaled linearly: ≈3.8–14.7 h per dataset",✗,measured throughput (panel d): eight one-core workers against the datasets per hour that training consumed
+R10,"R10 throughput at 16,384 × 8,192",SERGIO,?,? demos use 100 genes; breaks on NumPy ≥ 1.24 without a patch,✗,measured throughput (panel d): eight one-core workers against the datasets per hour that training consumed

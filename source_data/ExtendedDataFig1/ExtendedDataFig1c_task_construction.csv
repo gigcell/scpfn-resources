@@ -1,0 +1,6 @@
+step,specification
+Simulated dataset,"8 donors x 8 cell types x 256 cells, 8,192 genes; reused for 32 tasks"
+Target (final probabilities),"0.60 donor attribute, 2 classes; 0.20 donor attribute, 4 classes; 0.15 cell type, 2 to 8 classes; 0.05 donor identity, 2 to 8 classes"
+Support and query,query cells from donors not in the support (except for donor identity); 1 to 100 labelled cells per class; 100 query cells per class
+Anonymous genes,"a random 2,048, 4,096 or 8,192 of the genes, in random order; class labels permuted; counts (70%) or log-normalized values (30%)"
+Training task,"labelled support cells and query cells: no gene names, no metadata"

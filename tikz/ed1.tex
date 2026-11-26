@@ -1,0 +1,575 @@
+% Extended Data Fig. 1: scPrior and scPFN (schematic), 180 mm x 173 mm.
+%
+% Build:  python make_figures.py ExtendedDataFig1   (compiles this file with pdflatex, writes output/ExtendedDataFig1.*)
+% or:     pdflatex ed1.tex   in this folder (pdflatex with the standalone class, TikZ, helvet and newtxsf).
+%
+% Units are millimetres with the origin at the top-left corner and y pointing down (x=1mm, y=-1mm), so a coordinate
+% is a position on the page. Every panel is a scope shifted to its top-left corner. Toy glyph values and the parameter
+% labels of the network blocks come from ed1_data.tex; the texts are those of the Supplementary Methods. Text is 5.5 pt
+% or larger; sub- and superscripts are 5 pt.
+\documentclass{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{newtxsf}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\pdfinfoomitdate=1 \pdfsuppressptexinfo=-1 \pdftrailerid{}
+
+% ----------------------------------------------------------------------------------------------------------- fonts
+% Sizes are given in TeX points, a little above the nominal value, so that they are at least 5.5, 6, 7 and 8 PostScript
+% points in the PDF (1 TeX pt = 0.996 PostScript pt); sub- and superscripts are at least 5 PostScript points.
+\newcommand{\fs}{\fontsize{5.53}{6.9}\selectfont}           % annotations
+\newcommand{\fsb}{\fontsize{5.53}{6.9}\selectfont\bfseries}
+\newcommand{\fn}{\fontsize{6.03}{7.4}\selectfont}             % block labels
+\newcommand{\fnb}{\fontsize{6.03}{7.4}\selectfont\bfseries}
+\newcommand{\ft}{\fontsize{7.03}{8}\selectfont\bfseries}    % panel titles
+\newcommand{\fl}{\fontsize{8.04}{9}\selectfont\bfseries}    % panel letters
+\DeclareMathSizes{5.53}{5.53}{5.03}{5.03}
+\DeclareMathSizes{6.03}{6.03}{5.03}{5.03}
+\DeclareMathSizes{7.03}{7.03}{5.53}{5.03}
+\DeclareMathSizes{8.04}{8.04}{6.03}{5.03}
+
+% ---------------------------------------------------------------------------------------------------------- colours
+\definecolor{ink}{HTML}{222222}
+\definecolor{muted}{HTML}{6B6B6B}
+\definecolor{linec}{HTML}{55606B}
+\definecolor{scpfn}{HTML}{167C80}      % data values (the paper's scPFN teal)
+\definecolor{clA}{HTML}{167C80}       % class 1
+\definecolor{clB}{HTML}{E08A2B}       % class 2
+\definecolor{mlpc}{HTML}{3F69A5}      % learned feed-forward blocks
+\definecolor{attc}{HTML}{C8553D}      % learned attention blocks and learned tokens
+\definecolor{nopc}{HTML}{8B96A3}      % computed, no parameters
+\definecolor{opc}{HTML}{7B4F9D}       % gene-gene operator (optional)
+\definecolor{stagebg}{HTML}{F3F5F7}
+\definecolor{cellbg}{HTML}{EDF2F2}
+\colorlet{opbg}{opc!5!white}
+
+\input{ed1_data}
+
+% ----------------------------------------------------------------------------------------------------------- styles
+\tikzset{
+  every node/.style={inner sep=0pt, outer sep=0pt, text=ink},
+  t/.style={font=\fs, anchor=base west},                    % text at its left baseline
+  tc/.style={font=\fs, anchor=base},
+  te/.style={font=\fs, anchor=base east},
+  m/.style={font=\fs, anchor=base west, text=muted},
+  mc/.style={font=\fs, anchor=base, text=muted},
+  hd/.style={font=\fnb, anchor=base west},
+  plabel/.style={font=\fl, anchor=north west},
+  ptitle/.style={font=\ft, anchor=base west},
+  ar/.style={-{Stealth[length=1.45mm,width=1.15mm]}, draw=linec, line width=0.5pt, rounded corners=0.7mm},
+  ln/.style={draw=linec, line width=0.5pt, rounded corners=0.7mm},
+  blk/.style={rounded corners=0.9mm, line width=0.5pt, font=\fn, align=center, anchor=center},
+  mlp/.style={blk, draw=mlpc, fill=mlpc!14!white},
+  att/.style={blk, draw=attc, fill=attc!15!white},
+  nop/.style={blk, draw=nopc, fill=nopc!17!white},
+  num/.style={circle, fill=ink, text=white, font=\fsb, minimum size=2.9mm, anchor=center},
+  plus/.style={circle, draw=linec, fill=white, line width=0.45pt, minimum size=2.5mm, anchor=center,
+               path picture={\draw[linec, line width=0.45pt] (path picture bounding box.west) ++(0.55mm,0) --
+                 ($(path picture bounding box.east)+(-0.55mm,0)$) (path picture bounding box.north) ++(0,-0.55mm) --
+                 ($(path picture bounding box.south)+(0,0.55mm)$);}},
+  minus/.style={circle, draw=linec, fill=white, line width=0.45pt, minimum size=2.5mm, anchor=center,
+               path picture={\draw[linec, line width=0.45pt] (path picture bounding box.west) ++(0.55mm,0) --
+                 ($(path picture bounding box.east)+(-0.55mm,0)$);}},
+}
+
+% ----------------------------------------------------------------------------------------------------------- glyphs
+% \heat[gap]{x}{y}{cell width}{cell height}{rows macro}{colour}: a grid of values 0-100, top-left corner at (x,y)
+\newcommand{\heat}[7][0.12]{%
+  \foreach \row [count=\r from 0] in #6 {%
+    \foreach \v [count=\c from 0] in \row {%
+      \fill[fill=#7!\v!cellbg] ({#2+\c*#4},{#3+\r*#5}) rectangle ++({#4-#1},{#5-#1});}}}
+% \colrow[gap]{x}{y}{cell width}{cell height}{colours macro}: one row of cells with given colours
+\newcommand{\colrow}[6][0.12]{%
+  \foreach \col [count=\c from 0] in #6 {\fill[fill=\col] ({#2+\c*#4},{#3}) rectangle ++({#4-#1},{#5-#1});}}
+% \tok{x}{y}{size}{colour}: one token (top-left corner)
+\newcommand{\tok}[4]{\path[draw=#4!85!black, fill=#4!60!white, line width=0.3pt, rounded corners=0.22mm]
+  (#1,#2) rectangle ++(#3,#3);}
+% \blockat{style}{name}{x centre}{y centre}{width}{height}{text}
+\newcommand{\blockat}[7]{\node[#1, minimum width=#5mm, minimum height=#6mm] (#2) at (#3,#4) {#7};}
+% \blocktwo{style}{name}{x centre}{y centre}{width}{height}{line 1}{line 2}: a block with a two-line label (6 pt);
+% \blocktwos is the same at 5.5 pt. The lines are separate nodes, so that each is its own text object in the PDF.
+\newcommand{\blocktwo}[8]{\node[#1, minimum width=#5mm, minimum height=#6mm] (#2) at (#3,#4) {};
+  \node[font=\fn, anchor=base] at (#3,{#4-0.5}) {#7};
+  \node[font=\fn, anchor=base] at (#3,{#4+2.1}) {#8};}
+\newcommand{\blocktwos}[8]{\node[#1, minimum width=#5mm, minimum height=#6mm] (#2) at (#3,#4) {};
+  \node[font=\fs, anchor=base] at (#3,{#4-0.45}) {#7};
+  \node[font=\fs, anchor=base] at (#3,{#4+1.95}) {#8};}
+% pooling trapezoids: \poold{x centre}{y top}{top width}{bottom width}{height} narrows downwards,
+% \poolr{x left}{y centre}{left height}{right height}{width} narrows to the right
+\newcommand{\poold}[5]{\path[draw=nopc, fill=nopc!17!white, line width=0.5pt, rounded corners=0.5mm]
+  ({#1-#3/2},#2) -- ({#1+#3/2},#2) -- ({#1+#4/2},{#2+#5}) -- ({#1-#4/2},{#2+#5}) -- cycle;}
+\newcommand{\poolr}[5]{\path[draw=nopc, fill=nopc!17!white, line width=0.5pt, rounded corners=0.5mm]
+  (#1,{#2-#3/2}) -- ({#1+#5},{#2-#4/2}) -- ({#1+#5},{#2+#4/2}) -- (#1,{#2+#3/2}) -- cycle;}
+
+\begin{document}
+\begin{tikzpicture}[x=1mm, y=-1mm, line cap=round, line join=round]
+\useasboundingbox (0,0) rectangle (180,173);
+
+% =================================================================================================================
+% a   scPrior: an experiment design is drawn once, then cells are sampled from it
+% =================================================================================================================
+% \tile{x}{y}{name}{line 1}{line 2}{line 3}{1 if new or stronger in the full configuration}: text of a design component,
+% right of its 10.5 mm x 9.6 mm icon, which is drawn afterwards in a scope shifted to (x,y)
+\newcommand{\tile}[7]{%
+  \path[draw=nopc!55!white, fill=white, line width=0.4pt, rounded corners=0.7mm] (#1,#2) rectangle ++(10.5,9.6);
+  \node[t, font=\fsb] (tilename) at ({#1+12.0},{#2+2.3}) {#3};
+  \ifnum#7=1 \fill[scpfn] ($(tilename.base east)+(1.2mm,0.7mm)$) circle (0.7);\fi
+  \node[t] at ({#1+12.0},{#2+4.8}) {#4};
+  \node[t] at ({#1+12.0},{#2+7.2}) {#5};
+  \node[t] at ({#1+12.0},{#2+9.6}) {#6};}
+\begin{scope}[shift={(0,0.6)}]
+\node[plabel] at (0,0.4) {a};
+\node[ptitle] at (5,3.5) {scPrior simulates a complete experiment};
+\fill[scpfn] (80.2,2.7) circle (0.7);
+\node[m] at (81.8,3.5) {new or stronger in the full configuration};
+
+% ---- 1: the experiment design, drawn once per dataset ------------------------------------------------------------
+\fill[stagebg, rounded corners=1.5mm] (0,5.3) rectangle (60.5,51.6);
+\node[num] at (3.1,8.7) {1};
+\node[hd] at (5.6,9.4) {Draw an experiment design, once per dataset};
+\node[m] at (5.6,12.2) {4 studies, 8 donors, 8 cell types, 8,192 genes};
+\tile{2.0}{14.6}{Cell types}{programs on a}{hierarchy; hidden}{subtypes}{1}
+\tile{31.5}{14.6}{Cell states}{shared programs,}{usage varies}{between donors}{1}
+\tile{2.0}{26.8}{Donors}{covariates from a}{vine copula}{(age, sex, \dots)}{0}
+\tile{31.5}{26.8}{Ageing}{stochastic walk}{of each donor's}{expression}{1}
+\tile{2.0}{39.0}{Gene abundance}{lognormal body,}{a few highly}{expressed genes}{0}
+\tile{31.5}{39.0}{Nuisance}{gene-wise shifts}{by study, batch}{and donor}{0}
+% cell types: a hierarchy of eight types
+\begin{scope}[shift={(2.0,14.6)}]
+\draw[linec, line width=0.4pt] (5.25,1.4) -- (2.75,3.6) (5.25,1.4) -- (7.75,3.6)
+  (2.75,3.6) -- (1.5,5.8) (2.75,3.6) -- (4.0,5.8) (7.75,3.6) -- (6.5,5.8) (7.75,3.6) -- (9.0,5.8)
+  (1.5,5.8) -- (0.95,7.9) (1.5,5.8) -- (2.05,7.9) (4.0,5.8) -- (3.45,7.9) (4.0,5.8) -- (4.55,7.9)
+  (6.5,5.8) -- (5.95,7.9) (6.5,5.8) -- (7.05,7.9) (9.0,5.8) -- (8.45,7.9) (9.0,5.8) -- (9.55,7.9);
+\foreach \x/\col in {0.95/clA, 2.05/clA!75!white, 3.45/clA!55!white, 4.55/clA!35!white,
+                     5.95/clB, 7.05/clB!75!white, 8.45/clB!55!white, 9.55/clB!35!white} {
+  \fill[fill=\col] (\x,8.15) circle (0.5);}
+\end{scope}
+% cell states: three shared programs with different usage in four donors
+\begin{scope}[shift={(31.5,14.6)}]
+\foreach \a/\b [count=\i from 0] in \dUSAGE {
+  \fill[scpfn] (0.9,{1.25+\i*1.9}) rectangle ({0.9+8.7*\a},{2.6+\i*1.9});
+  \fill[scpfn!45!white] ({0.9+8.7*\a},{1.25+\i*1.9}) rectangle ({0.9+8.7*\b},{2.6+\i*1.9});
+  \fill[nopc!45!white] ({0.9+8.7*\b},{1.25+\i*1.9}) rectangle (9.6,{2.6+\i*1.9});}
+\end{scope}
+% donors: dependent covariates (first tree of a vine)
+\begin{scope}[shift={(2.0,26.8)}]
+\draw[linec, line width=0.4pt] (5.0,4.9) -- (1.9,2.2) (5.0,4.9) -- (8.5,2.4) (5.0,4.9) -- (2.3,7.6) (5.0,4.9) -- (8.3,7.5);
+\foreach \x/\y/\col in {5.0/4.9/scpfn, 1.9/2.2/scpfn!55!white, 8.5/2.4/scpfn!55!white, 2.3/7.6/nopc!60!white, 8.3/7.5/nopc!60!white} {
+  \path[draw=linec, fill=\col, line width=0.35pt] (\x,\y) circle (1.05);}
+\end{scope}
+% ageing: stochastic walks of three donors
+\begin{scope}[shift={(31.5,26.8)}]
+\draw[linec, line width=0.4pt] (1.0,0.9) -- (1.0,8.7) -- (9.8,8.7);
+\begin{scope}[shift={(1.5,4.8)}, xscale=8.0, yscale=3.1]
+\draw[nopc, line width=0.5pt] \dWALKa;
+\draw[scpfn!50!white, line width=0.5pt] \dWALKb;
+\draw[scpfn, line width=0.5pt] \dWALKc;
+\end{scope}
+\end{scope}
+% gene abundance: lognormal body and a few highly expressed genes
+\begin{scope}[shift={(2.0,39.0)}]
+\fill[scpfn!28!white] plot[domain=0.9:9.7, samples=30] (\x,{8.5-6.6*exp(-(\x-3.9)*(\x-3.9)/3.4)}) -- (9.7,8.5) -- (0.9,8.5) -- cycle;
+\draw[scpfn, line width=0.5pt] plot[domain=0.9:9.7, samples=30] (\x,{8.5-6.6*exp(-(\x-3.9)*(\x-3.9)/3.4)});
+\draw[linec, line width=0.4pt] (0.7,8.5) -- (9.9,8.5);
+\foreach \x/\h in {7.7/1.7, 8.6/2.7, 9.4/1.2} {\draw[scpfn!70!black, line width=0.7pt, line cap=butt] (\x,8.5) -- (\x,{8.5-\h});}
+\end{scope}
+% nuisance: gene-wise shifts by study, batch and donor
+\begin{scope}[shift={(31.5,39.0)}]
+\colrow{0.75}{1.3}{1.0}{1.7}{\dSHIFTa}
+\colrow{0.75}{3.95}{1.0}{1.7}{\dSHIFTb}
+\colrow{0.75}{6.6}{1.0}{1.7}{\dSHIFTc}
+\end{scope}
+
+% ---- 2: every cell is sampled from the design ----------------------------------------------------------------------
+\fill[stagebg, rounded corners=1.5mm] (62.5,5.3) rectangle (95.5,51.6);
+\node[num] at (65.6,8.7) {2};
+\node[hd] at (68.1,9.4) {Sample every cell};
+\path[draw=nopc!55!white, fill=white, line width=0.4pt, rounded corners=0.8mm] (63.9,11.2) rectangle (94.1,25.3);
+\node[t, font=\fsb] at (65.2,14.0) {Expression profile};
+\heat{65.2}{15.3}{2.3}{1.7}{\dPROFILE}{scpfn}
+\node[t] at (65.2,19.9) {abundance $\times$ exp(effects of};
+\node[t] at (65.2,22.3) {cell type, state, donor, study};
+\node[t] at (65.2,24.7) {and batch), normalized};
+\path[draw=nopc!55!white, fill=white, line width=0.4pt, rounded corners=0.8mm] (63.9,27.2) rectangle (94.1,36.0);
+\node[t, font=\fsb] at (65.2,30.0) {Library size};
+\node[t] at (65.2,32.5) {study, batch, donor and cell};
+\node[t] at (65.2,34.9) {terms add on the log scale};
+\path[draw=nopc!55!white, fill=white, line width=0.4pt, rounded corners=0.8mm] (63.9,37.9) rectangle (94.1,50.2);
+\node[t, font=\fsb] at (65.2,40.7) {Counts};
+\fill[cellbg, rounded corners=0.3mm] (65.2,41.7) rectangle ++(27.6,2.8);
+\foreach \v [count=\c from 0] in \dCOUNTROW {\node[tc] at ({66.35+\c*2.3},43.8) {\v};}
+\node[t] at (65.2,46.9) {gamma--Poisson; overdispersion};
+\node[t] at (65.2,49.3) {falls with the mean};
+\draw[ar] (79.0,25.3) -- (79.0,27.1);
+\draw[ar] (79.0,36.0) -- (79.0,37.8);
+
+% ---- 3: the simulated dataset --------------------------------------------------------------------------------------
+\fill[stagebg, rounded corners=1.5mm] (97.5,5.3) rectangle (122,51.6);
+\node[num] at (100.6,8.7) {3};
+\node[hd] at (103.1,9.4) {Dataset};
+\foreach \r/\col in {0/clA, 1/clA, 2/clA, 3/clA!50!white, 4/clA!50!white, 5/clA!50!white,
+                     6/clB, 7/clB, 8/clB, 9/clB!50!white, 10/clB!50!white, 11/clB!50!white} {
+  \fill[fill=\col] (100.3,{12.6+\r*1.3}) rectangle ++(1.1,1.18);}
+\foreach \r/\col in {0/ink!75!white, 1/ink!40!white, 2/ink!15!white, 3/ink!75!white, 4/ink!40!white, 5/ink!15!white,
+                     6/ink!75!white, 7/ink!40!white, 8/ink!15!white, 9/ink!75!white, 10/ink!40!white, 11/ink!15!white} {
+  \fill[fill=\col] (101.7,{12.6+\r*1.3}) rectangle ++(1.1,1.18);}
+\heat{103.3}{12.6}{1.3}{1.3}{\dCNT}{scpfn}
+\node[t] at (99.6,31.0) {counts, cells $\times$ genes;};
+\node[m] at (99.6,33.4) {strips: cell type, donor};
+\path[draw=nopc, fill=white, dashed, line width=0.5pt, rounded corners=0.8mm] (99.0,36.0) rectangle (120.5,48.0);
+\node[t, font=\fsb] at (100.3,38.9) {Kept apart};
+\node[t] at (100.3,41.5) {the labels and};
+\node[t] at (100.3,43.9) {latent variables};
+\node[t] at (100.3,46.3) {of every cell};
+\draw[ar] (59.6,20.0) -- (63.7,20.0);
+\draw[ar] (94.3,20.0) -- (98.4,20.0);
+
+% ---- package capabilities outside the trained prior ----------------------------------------------------------------
+\path[draw=nopc, dashed, line width=0.5pt, rounded corners=0.9mm] (0,53.0) rectangle (122,57.4);
+\node[t] at (1.8,55.9) {Package only, not in the trained prior: ambient RNA, doublets, dropout, 5$'$ and length bias, FFPE decay, plate effects};
+\end{scope}
+
+% =================================================================================================================
+% b   the three mechanisms that encode a class
+% =================================================================================================================
+\begin{scope}[shift={(126,0.6)}]
+\node[plabel] at (0,0.4) {b};
+\node[ptitle] at (5,3.5) {Three ways to encode a class};
+% mean programs on a hierarchy (classes x genes)
+\heat[0.0]{0.3}{6.9}{0.75}{1.28}{\dMEAN}{scpfn}
+\draw[nopc, line width=0.4pt] (0.3,6.9) rectangle ++(18.0,10.24);
+\node[mc] at (9.3,19.6) {classes $\times$ genes};
+\node[t, font=\fsb] at (20.6,8.9) {Mean programs (2 in 4)};
+\node[t] at (20.6,11.6) {Classes differ in the mean of gene};
+\node[t] at (20.6,14.0) {programs. Related classes share};
+\node[t] at (20.6,16.4) {programs (hierarchy).};
+% intermittent markers (cells of two classes x genes)
+\heat[0.0]{0.3}{23.7}{1.125}{0.853}{\dMARK}{scpfn}
+\draw[nopc, line width=0.4pt] (0.3,23.7) rectangle ++(18.0,10.24);
+\draw[ink, line width=0.5pt] (0.3,28.82) -- (18.3,28.82);
+\node[mc] at (9.3,36.4) {cells $\times$ genes};
+\node[t, font=\fsb] at (20.6,25.7) {Intermittent markers (1 in 4)};
+\node[t] at (20.6,28.4) {Marker genes are switched on in};
+\node[t] at (20.6,30.8) {only part of a class's cells.};
+% signed covariance (two gene programs in two classes)
+\draw[nopc, line width=0.4pt] (0.3,40.5) rectangle ++(8.6,10.24) (9.7,40.5) rectangle ++(8.6,10.24);
+\foreach \u/\w in \dCOVA {\fill[clA] ({4.6+1.45*\u},{45.62-1.6*\w}) circle (0.3);}
+\foreach \u/\w in \dCOVB {\fill[clB] ({14.0+1.45*\u},{45.62-1.6*\w}) circle (0.3);}
+\node[mc] at (4.6,53.2) {class 1};
+\node[mc] at (14.0,53.2) {class 2};
+\node[t, font=\fsb] at (20.6,42.5) {Signed covariance (1 in 4)};
+\node[t] at (20.6,45.2) {Class means are equal; classes};
+\node[t] at (20.6,47.6) {differ in the sign of the};
+\node[t] at (20.6,50.0) {covariation between genes.};
+\end{scope}
+
+% =================================================================================================================
+% c   scPrior: from a simulated dataset to training tasks
+% =================================================================================================================
+\begin{scope}[shift={(0,60)}]
+\node[plabel] at (0,0.4) {c};
+\node[ptitle] at (5,3.5) {scPrior cuts every simulated dataset into 32 training tasks with anonymous genes};
+% the dataset, reused for 32 tasks
+\path[draw=nopc!70!white, fill=white, line width=0.4pt] (3.9,6.5) rectangle ++(21.3,13.6);
+\path[draw=nopc!70!white, fill=white, line width=0.4pt] (3.0,7.4) rectangle ++(21.3,13.6);
+\path[draw=nopc!70!white, fill=white, line width=0.4pt] (2.1,8.3) rectangle ++(21.3,13.6);
+\foreach \r/\col in {0/ink!75!white, 1/ink!75!white, 2/ink!40!white, 3/ink!40!white, 4/ink!15!white, 5/ink!15!white,
+                     6/ink!60!white, 7/ink!60!white, 8/ink!28!white, 9/ink!28!white} {
+  \fill[fill=\col] (2.4,{8.6+\r*1.3}) rectangle ++(1.0,1.18);}
+\foreach \r/\col in {0/clA, 1/clB, 2/clA, 3/clB, 4/clA, 5/clB, 6/clA, 7/clB, 8/clA, 9/clB} {
+  \fill[fill=\col!70!white] (3.6,{8.6+\r*1.3}) rectangle ++(1.0,1.18);}
+\heat{4.9}{8.6}{1.3}{1.3}{\dDSET}{scpfn}
+\node[t] at (2.1,24.9) {8 donors $\times$ 8 cell types};
+\node[t] at (2.1,27.3) {$\times$ 256 cells, 8,192 genes;};
+\node[t] at (2.1,29.7) {reused for 32 tasks};
+\draw[ar] (26.4,15.0) -- (31.4,15.0);
+% the target
+\fill[stagebg, rounded corners=1.5mm] (32.5,5.6) rectangle (76.0,31.4);
+\node[hd] at (34.2,9.3) {Draw a target};
+\foreach \p/\lab [count=\r from 0] in {\pTargeta/{donor attribute, 2 classes}, \pTargetb/{donor attribute, 4 classes},
+                                       \pTargetc/{cell type, 2--8 classes}, \pTargetd/{donor identity, 2--8 classes}} {
+  \node[te] at (39.6,{13.6+\r*3.7}) {\p};
+  \fill[scpfn] (40.6,{11.9+\r*3.7}) rectangle ++({15*\p},2.0);
+  \node[t] at (50.6,{13.6+\r*3.7}) {\lab};}
+\node[m] at (34.2,29.4) {probabilities of the full-configuration stage};
+\draw[ar] (76.5,15.0) -- (80.5,15.0);
+% donors: support and query
+\fill[stagebg, rounded corners=1.5mm] (81.0,5.6) rectangle (118.5,31.4);
+\node[hd] at (82.7,9.3) {Split the donors};
+\foreach \i/\col in {0/clA, 1/clA, 2/clA, 3/clB, 4/clB, 5/clB} {\fill[fill=\col] ({84.6+\i*3.7},13.9) circle (1.4);}
+\foreach \i/\col in {6/clA, 7/clB} {\path[draw=\col, fill=white, line width=0.7pt] ({86.6+\i*3.7},13.9) circle (1.3);}
+\draw[linec, line width=0.4pt, dash pattern=on 0.7mm off 0.5mm] (106.5,11.4) -- (106.5,16.4);
+\node[mc] at (93.9,18.9) {support donors};
+\node[mc] at (110.7,18.9) {query};
+\node[t] at (82.7,22.4) {Query cells come from other donors};
+\node[t] at (82.7,24.8) {(except for donor identity);};
+\node[t] at (82.7,27.2) {1--100 labelled cells per class,};
+\node[t] at (82.7,29.6) {100 query cells per class.};
+\draw[ar] (119.0,15.0) -- (123.0,15.0);
+% genes: subset, random order, no names
+\fill[stagebg, rounded corners=1.5mm] (123.5,5.6) rectangle (157.5,31.4);
+\node[hd] at (125.2,9.3) {Anonymize the genes};
+\foreach \i/\g in \dGENEdrop {
+  \path[draw=nopc!70!white, fill=white, line width=0.4pt, rounded corners=0.3mm] ({126.4+\i*3.3},10.9) rectangle ++(2.5,2.5);
+  \node[mc] at ({127.65+\i*3.3},12.75) {\g};}
+\foreach \i/\g in \dGENEkeep {
+  \path[draw=scpfn, fill=scpfn!12!white, line width=0.4pt, rounded corners=0.3mm] ({126.4+\i*3.3},10.9) rectangle ++(2.5,2.5);
+  \node[tc] at ({127.65+\i*3.3},12.75) {\g};}
+\foreach \src [count=\j from 0] in \dPERM {
+  \draw[scpfn, line width=0.5pt] ({127.65+\src*3.3},13.5) -- ({132.6+\j*3.3},17.1);
+  \path[draw=scpfn, fill=scpfn!35!white, line width=0.4pt, rounded corners=0.3mm] ({131.35+\j*3.3},17.2) rectangle ++(2.5,2.5);}
+\node[t] at (125.2,22.9) {A random 2,048, 4,096 or 8,192};
+\node[t] at (125.2,25.3) {genes in random order; class};
+\node[t] at (125.2,27.7) {labels permuted; counts (70\%) or};
+\node[t] at (125.2,30.1) {log-normalized values (30\%).};
+\draw[ar] (158.0,15.0) -- (161.3,15.0);
+% the training task
+\node[hd] at (162,9.3) {Training task};
+\foreach \r/\col in {0/clA, 1/clA, 2/clB, 3/clB} {\fill[fill=\col] (163.4,{11.0+\r*1.5}) rectangle ++(1.2,1.38);}
+\heat{165.0}{11.0}{1.5}{1.5}{\dTS}{scpfn}
+\foreach \r in {0,1} {\path[draw=nopc, fill=white, line width=0.35pt] (163.46,{18.36+\r*1.5}) rectangle ++(1.08,1.26);}
+\heat{165.0}{18.3}{1.5}{1.5}{\dTQ}{scpfn}
+\node[t] at (162,24.5) {labelled support};
+\node[t] at (162,26.9) {cells and query};
+\node[t] at (162,29.3) {cells; no gene};
+\node[t] at (162,31.7) {names or metadata};
+\end{scope}
+
+% =================================================================================================================
+% d, e   scPFN and the gene-gene operator
+% =================================================================================================================
+\begin{scope}[shift={(0,94)}]
+\node[plabel] at (0,0.4) {d};
+\node[ptitle] at (5,3.5) {scPFN: one forward pass turns a labelled task into class probabilities};
+\node[font=\fs, anchor=base east, text=muted] at (179.4,3.5) {\pTotal{} learned parameters, \pBackbone{} without the gene--gene operator};
+
+% ---- stage 1: the support cells of each class become class summaries (flows downwards) ---------------------------
+\fill[stagebg, rounded corners=1.5mm] (0,5.3) rectangle (48,79);
+\node[num] at (3.1,8.7) {1};
+\node[hd] at (5.6,9.4) {Summarize each class};
+% support cells with their labels
+\foreach \r in {0,1,2} {\fill[clA] (11.2,{12.5+\r*1.55}) rectangle ++(1.2,1.43);}
+\foreach \r in {3,4,5} {\fill[clB] (11.2,{12.5+\r*1.55}) rectangle ++(1.2,1.43);}
+\heat{13.25}{12.5}{1.55}{1.55}{\dXS}{scpfn}
+\node[t, font=\fn] at (30.4,14.5) {$X_S$, $y_S$};
+\node[m] at (30.4,17.2) {$N$ support cells,};
+\node[m] at (30.4,19.5) {$G$ unnamed genes};
+\node[m] at (30.4,21.8) {in any order};
+% main path
+\blockat{nop}{feat}{21}{27.0}{24}{4.8}{per-gene features}
+\blockat{mlp}{phi}{21}{33.8}{24}{4.8}{MLP $\varphi$}
+\poold{21}{38.2}{24}{14}{4.0}
+\node[tc] at (21,40.9) {pool over genes $\mathcal{R}$};
+\foreach \i in {0,1,2} {\tok{15.0+\i*2.1}{44.2}{1.7}{clA}}
+\foreach \i in {3,4,5} {\tok{15.0+\i*2.1}{44.2}{1.7}{clB}}
+\blockat{mlp}{rows}{21}{50.4}{24}{4.8}{Linear + ResMLP $\times$3}
+\blockat{att}{route}{21}{57.2}{24}{4.8}{routing attention}
+\blockat{nop}{wmean}{21}{64.0}{24}{4.8}{weighted mean of $v$}
+\draw[ar] (21,22.0) -- (21,24.5);
+\draw[ar] (21,29.4) -- (21,31.3);
+\draw[ar] (21,36.2) -- (21,38.1);
+\draw[ar] (21,42.2) -- (21,44.0);
+\draw[ar] (21,46.1) -- (21,47.9);
+\draw[ar] (21,52.8) -- (21,54.7);
+\draw[ar] (21,59.6) -- (21,61.5);
+\draw[ar] (21,66.4) -- (21,68.2);
+% the per-gene views of the support cells bypass the encoder
+\draw[ar] (11.0,17.15) -- (4.7,17.15) -- (4.7,64.0) -- (8.9,64.0);
+\node[mc, rotate=90] at (3.5,40.5) {per-gene views $v$ of the support cells};
+% shapes and learned parameters
+\node[m] at (34.3,27.6) {[$N$, $G$, 10\,$|$\,9]};
+\node[m] at (34.3,33.2) {[$N$, $G$, 64]};
+\node[t, text=mlpc] at (34.3,35.6) {\pPhi};
+\node[m] at (34.3,40.8) {[$N$, 256]};
+\node[m] at (34.3,45.7) {one per cell};
+\node[m] at (34.3,49.8) {[$N$, 448]};
+\node[t, text=mlpc] at (34.3,52.2) {\pRows};
+\foreach \i in {0,1,2,3} {\foreach \j in {0,1} {\tok{36.4+\i*1.4}{55.6+\j*1.4}{1.1}{attc}}}
+\draw[ar] (36.1,56.9) -- (33.1,56.9);
+\node[t, text=attc] at (42.6,57.6) {\pRouting};
+\node[m] at (34.3,61.0) {8 queries};
+% class summaries
+\heat{6.5}{68.4}{1.45}{1.45}{\dSA}{clA}
+\heat{22.5}{68.4}{1.45}{1.45}{\dSB}{clB}
+\draw[clA, line width=0.6pt] (6.35,68.25) rectangle (21.03,72.78);
+\draw[clB, line width=0.6pt] (22.35,68.25) rectangle (37.03,72.78);
+\node[tc] at (21.7,75.2) {class summaries $s_{ck}$, up to 4 per class};
+\node[mc] at (21.7,77.9) {[$C$, $k$, $G$, 4\,$|$\,3]};
+
+% ---- the operator's input from the support cells, and the legend ------------------------------------------------
+\draw[ar] (27.4,22.0) -- (27.4,23.6) -- (73.4,23.6);
+\node[m] at (50.6,22.8) {support cells};
+\path[draw=mlpc, fill=mlpc!14!white, line width=0.5pt, rounded corners=0.4mm] (50.6,26.6) rectangle ++(3.2,1.9);
+\node[t] at (55.0,28.3) {learned MLP};
+\path[draw=attc, fill=attc!15!white, line width=0.5pt, rounded corners=0.4mm] (50.6,29.3) rectangle ++(3.2,1.9);
+\node[t] at (55.0,31.0) {attention};
+\tok{51.5}{32.1}{1.6}{attc}
+\node[t] at (55.0,33.7) {learned token};
+\path[draw=nopc, fill=nopc!17!white, line width=0.5pt, rounded corners=0.4mm] (50.6,34.7) rectangle ++(3.2,1.9);
+\node[t] at (55.0,36.4) {no parameters};
+\path[draw=opc, fill=opbg, dashed, line width=0.5pt, rounded corners=0.4mm] (50.6,37.4) rectangle ++(3.2,1.9);
+\node[t] at (55.0,39.1) {optional};
+\node[t, text=mlpc] at (50.6,41.8) {5.6k};
+\node[t] at (55.0,41.8) {parameters};
+
+% ---- e: the gene-gene operator ------------------------------------------------------------------------------------
+\path[draw=opc, fill=opbg, dashed, line width=0.6pt, rounded corners=1.4mm]
+  (71.5,6.3) -- (159.2,6.3) -- (159.2,53.4) -- (143.2,53.4) -- (143.2,43.6) -- (87.5,43.6) -- (87.5,53.4) --
+  (71.5,53.4) -- cycle;
+\node[plabel] at (73.4,7.8) {e};
+\node[hd] at (77.4,10.7) {Gene--gene operator};
+\node[m] at (100.8,10.7) {optional; part of the reference model};
+\node[font=\fs, anchor=base east, text=opc] at (157.4,10.7) {+\pOperator{} parameters};
+% fitted statistics
+\path[draw=nopc, fill=white, line width=0.5pt, rounded corners=0.9mm] (73.5,13.3) rectangle (115.5,33.4);
+\node[t, font=\fsb] at (75.2,16.3) {Fit on the support cells, without gradients};
+\heat{75.2}{20.6}{1.25}{1.25}{\dMUA}{clA}
+\heat{75.2}{22.2}{1.25}{1.25}{\dMUB}{clB}
+\node[t] at (75.2,28.3) {class means $\mu_c$};
+\heat[0.08]{94.0}{18.6}{0.95}{0.95}{\dSIGMA}{opc}
+\node[t] at (94.0,28.3) {pooled covariance $\widehat{\Sigma}$:};
+\node[m] at (94.0,31.2) {diagonal + rank $\le$ 32};
+\node[m] at (102.8,22.9) {$G \times G$};
+% gate and initialization
+\node[t] at (118.2,16.3) {Gate for a class with $n_c$ labelled cells:};
+\node[t] at (118.2,18.9) {$\gamma_c = (n_c - 1)/(n_c + 3)$, and $\gamma_c = 0$ for $n_c = 1$.};
+\node[t] at (118.2,22.4) {Both paths are gated and start at zero, so};
+\node[t] at (118.2,24.8) {adding the operator first leaves the};
+\node[t] at (118.2,27.2) {predictions unchanged.};
+% difference of the query to each class mean
+\node[minus] (diff) at (79.5,37.6) {};
+\draw[ar] (79.5,33.4) -- (79.5,36.3);
+\draw[ar] (68.1,49.0) -- (69.9,49.0) -- (69.9,37.6) -- (78.2,37.6);
+\node[m] at (72.8,36.5) {$z_q$};
+% gene path
+\colrow{73.0}{41.2}{1.3}{1.3}{\dWQ}
+\draw[ar] (79.5,38.9) -- (79.5,41.0);
+\node[t] at (88.4,42.3) {$w_{qc}$: whitened difference of every gene};
+\blocktwo{mlp}{glin}{79.5}{48.6}{14}{6.4}{Linear}{1--448}
+\draw[ar] (79.5,42.6) -- (79.5,45.3);
+% class path
+\blockat{nop, font=\fs}{maha}{101.3}{37.6}{25.4}{4.8}{Mahalanobis distance $M_{qc}$}
+\blockat{nop, font=\fs}{cent}{128.8}{37.6}{23.4}{4.8}{centred across classes}
+\draw[ar] (80.8,37.6) -- (88.5,37.6);
+\draw[ar] (114.0,37.6) -- (117.0,37.6);
+\draw[ar] (140.5,37.6) -- (147.6,37.6);
+\foreach \i in {0,1,2} {\path[draw=opc!85!black, fill=opc!35!white, line width=0.3pt, rounded corners=0.22mm]
+  ({147.9+\i*2.4},36.7) rectangle ++(1.8,1.8);}
+\node[mc] at (151.2,35.3) {3 scalars};
+\blocktwo{mlp}{gmlp}{151.2}{48.6}{14.6}{6.4}{MLP}{3--448--896}
+\draw[ar] (151.2,38.7) -- (151.2,45.3);
+
+% ---- Transformer layer and gene pooling (insets) ----------------------------------------------------------------
+\fill[stagebg, rounded corners=1.2mm] (161.4,6.3) rectangle (180,41.6);
+\node[t, font=\fsb] at (162.6,9.6) {Transformer layer};
+\blockat{nop, font=\fs}{ln1}{169.6}{13.9}{12.6}{3.2}{LayerNorm}
+\blocktwos{att}{mha}{169.6}{19.5}{12.6}{5.2}{self-attention}{8 heads}
+\node[plus] (add1) at (169.6,24.5) {};
+\blockat{nop, font=\fs}{ln2}{169.6}{28.4}{12.6}{3.2}{LayerNorm}
+\blocktwos{mlp}{ff}{169.6}{34.0}{12.6}{5.2}{MLP}{width 1,792}
+\node[plus] (add2) at (169.6,39.0) {};
+\draw[ln] (169.6,10.6) -- (169.6,12.3);
+\draw[ar] (169.6,15.5) -- (169.6,16.8);
+\draw[ln] (169.6,22.1) -- (add1);
+\draw[ar] (add1) -- (169.6,26.7);
+\draw[ar] (169.6,30.0) -- (169.6,31.3);
+\draw[ln] (169.6,36.6) -- (add2);
+\draw[ln] (add2) -- (169.6,41.0);
+\draw[ar] (169.6,11.2) -- (177.8,11.2) -- (177.8,24.5) -- (add1);
+\draw[ar] (169.6,26.0) -- (177.8,26.0) -- (177.8,39.0) -- (add2);
+\node[m] at (162.6,40.3) {$\times$2};
+\fill[stagebg, rounded corners=1.2mm] (161.4,43.2) rectangle (180,54.4);
+\node[t, font=\fsb] at (162.6,46.5) {$\mathcal{R}$: gene pooling};
+\node[t] at (162.6,49.4) {mean, RMS, max,};
+\node[t] at (162.6,51.9) {log-mean-exp};
+
+% ---- stages 2 and 3: every class is scored with the same weights -------------------------------------------------
+\path[draw=clB, fill=white, line width=0.5pt, rounded corners=1.3mm] (50.5,54.9) rectangle (164.9,77.4);
+\path[draw=clA, fill=white, line width=0.5pt, rounded corners=1.3mm] (49.2,56.2) rectangle (163.6,78.7);
+\node[m] at (89.0,53.0) {computed for every class $c$ with the same weights};
+% query cells
+\heat{52.5}{48.3}{1.55}{1.55}{\dXQ}{scpfn}
+\draw[ink, line width=0.6pt] (52.38,48.18) rectangle (67.9,49.82);
+\node[t, font=\fn] at (52.5,47.0) {$X_Q$};
+\node[m] at (57.0,47.0) {query cells};
+\draw[ar] (63.0,53.1) -- (63.0,58.7);
+% relation features of one query cell and one class summary
+\foreach \lab [count=\r from 0] in {$x_q$, $s_{ck}$, $x_q s_{ck}$, $|x_q{-}s_{ck}|$} {
+  \node[te] at (58.6,{58.9+\r*2.5+1.3}) {\lab};}
+\foreach \r in {0,1,2,3} {
+  \foreach \v [count=\c from 0] in {1,2,3,4,5,6,7,8,9,10} {\fill[cellbg] ({59.0+\c*1.4},{58.9+\r*2.5}) rectangle ++(1.28,1.5);}}
+\foreach \row [count=\r from 0] in \dREL {
+  \ifnum\r<4
+  \foreach \v [count=\c from 0] in \row {\fill[fill=scpfn!\v!cellbg] ({59.0+\c*1.4},{58.9+\r*2.5}) rectangle ++(1.28,1.5);}
+  \fi}
+\draw[ar] (38.0,70.5) -- (45.4,70.5) -- (45.4,62.15) -- (49.0,62.15);
+\node[tc] at (62.5,70.3) {relation features};
+\node[mc] at (62.5,72.7) {[$G$, 28\,$|$\,22]};
+% psi, pooling, projection
+\blocktwo{mlp}{psi}{79.5}{63.8}{9}{7.4}{MLP}{$\psi$}
+\poolr{86.2}{63.8}{7.4}{4.4}{5.0}
+\node[tc] at (88.6,64.4) {$\mathcal{R}$};
+\blockat{mlp}{proj}{97.4}{63.8}{8}{7.4}{Linear}
+\node[plus] (role) at (104.0,63.8) {};
+\tok{103.3}{67.4}{1.4}{attc}
+\draw[ar] (73.2,63.8) -- (74.9,63.8);
+\draw[ar] (84.1,63.8) -- (86.1,63.8);
+\draw[ar] (91.3,63.8) -- (93.3,63.8);
+\draw[ln] (101.5,63.8) -- (role);
+\draw[ln] (104.0,67.3) -- (role);
+\draw[ar] (role) -- (106.5,63.8);
+\foreach \i in {0,1,2,3} {\tok{106.7}{59.95+\i*2.0}{1.7}{clA}}
+\node[mc] at (79.5,70.3) {[$G$, 224]};
+\node[tc, text=mlpc] at (79.5,72.7) {\pPsi};
+\node[mc] at (88.6,70.3) {896};
+\node[mc] at (97.4,70.3) {448};
+\node[tc, text=mlpc] at (97.4,72.7) {\pTokens};
+\node[mc] at (105.6,70.3) {role};
+% program queries, transformer, pooling, classifier
+\blocktwo{att}{xatt}{116.9}{63.8}{13}{7.4}{cross-}{attention}
+\foreach \i in {0,1,2,3,4,5,6,7} {\tok{111.2+\i*1.45}{57.0}{1.15}{attc}}
+\draw[ar] (116.9,58.4) -- (116.9,60.0);
+\draw[ar] (108.6,63.8) -- (110.3,63.8);
+\draw[ar] (123.5,63.8) -- (125.1,63.8);
+\tok{125.3}{59.0}{0.86}{attc}
+\foreach \i in {0,1,2,3,4,5,6,7} {\tok{125.3}{60.05+\i*0.95}{0.86}{clA}}
+\blocktwo{att}{trf}{134.9}{63.8}{13}{7.4}{Transformer}{$\times$2}
+\draw[ar] (126.5,63.8) -- (128.3,63.8);
+\poolr{143.6}{63.8}{7.4}{4.4}{5.0}
+\draw[ar] (141.5,63.8) -- (143.5,63.8);
+\node[plus] (addh) at (151.2,63.8) {};
+\draw[ln] (148.7,63.8) -- (addh);
+\blockat{mlp}{cls}{157.8}{63.8}{8}{7.4}{MLP}
+\draw[ar] (addh) -- (153.7,63.8);
+\node[mc] at (116.9,70.3) {8 program queries};
+\node[tc, text=attc] at (116.9,72.7) {\pPrograms};
+\node[mc] at (134.9,70.3) {[9, 448]};
+\node[tc, text=attc] at (134.9,72.7) {\pTransformer};
+\node[mc] at (146.1,70.3) {mean\,$\Vert$\,max};
+\node[mc] at (146.1,72.7) {$h_{qc}$: 896};
+\node[mc] at (157.8,70.3) {logit};
+\node[tc, text=mlpc] at (157.8,72.7) {\pClassifier};
+% the operator's two paths enter the network
+\draw[ar, draw=opc] (79.5,51.9) -- (79.5,60.0);
+\draw[ar, draw=opc] (151.2,51.9) -- (addh);
+% stage captions
+\node[num] at (53.3,76.0) {2};
+\node[hd] at (55.8,76.7) {Compare query and class summaries gene by gene};
+\node[num] at (112.6,76.0) {3};
+\node[hd] at (115.1,76.7) {Score the class};
+% softmax over classes
+\blockat{nop}{soft}{168.5}{63.8}{4.2}{11.5}{}
+\node[font=\fs, rotate=90, anchor=center] at (168.5,63.8) {softmax};
+\draw[ar] (161.9,63.8) -- (166.3,63.8);
+\draw[ar] (170.7,63.8) -- (172.5,63.8);
+\draw[linec, line width=0.5pt] (172.9,59.6) -- (172.9,68.0);
+\fill[clA] (172.9,60.6) rectangle ++(6.3,2.3);
+\fill[clB] (172.9,64.7) rectangle ++(1.7,2.3);
+\node[mc] at (175.5,70.3) {$p(c\,|\,x_q)$};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,16 @@
+stratum,model,mean_donor_auroc,n_cases
+all|aligned,G1v2p,76.2,26
+all|none,G1v2p,70.3,165
+all|reversed,G1v2p,66.9,29
+all|aligned,k2b_l40k,78.0,26
+all|none,k2b_l40k,72.9,165
+all|reversed,k2b_l40k,77.4,29
+all|aligned,kumo_large,78.1,26
+all|none,kumo_large,73.2,165
+all|reversed,kumo_large,76.1,29
+all|aligned,diag:lr_all,75.0,26
+all|none,diag:lr_all,68.3,165
+all|reversed,diag:lr_all,73.5,29
+all|aligned,diag:lr_all_nosex,73.5,26
+all|none,diag:lr_all_nosex,68.4,165
+all|reversed,diag:lr_all_nosex,74.3,29

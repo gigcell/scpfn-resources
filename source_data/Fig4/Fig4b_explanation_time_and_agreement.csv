@@ -1,0 +1,15 @@
+model,method,label,seconds_per_cell,rho_cell_vs_exact_deletion,exact_by_construction,time_extrapolated
+G1v2p,dsloo_corrected_margin,"scPFN, one sweep",0.05982651277265291,0.997740217861653,False,False
+G1v2p,gxi_margin,"scPFN, gradient × input",0.019113377558339077,0.7599442464641669,False,False
+G1v2p,ig64_margin,"scPFN, integrated gradients",0.8710740062586487,0.7510739461382272,False,False
+G1v2p,exact_deletion_all_genes_extrapolated,"scPFN, exact deletion",65.95907079076464,1.0,True,True
+tabpfn35,exact_query_gene_deletion_margin,"TabPFN-3.5, exact deletion",2.4193675082629307,1.0,True,False
+tabpfn35,kernelshap_margin,"TabPFN-3.5, KernelSHAP",3.2987313833470315,0.8497543048624501,False,False
+tabpfn35,permutation_margin,"TabPFN-3.5, permutation",2.466963035131326,0.3541276902662282,False,False
+k2b_l40k,exact_query_gene_deletion_margin,"Kumo-L + scPrior, exact deletion",3.276709365607652,1.0,True,False
+k2b_l40k,kernelshap_margin,"Kumo-L + scPrior, KernelSHAP",4.479877415347131,0.9568090305639347,False,False
+k2b_l40k,permutation_margin,"Kumo-L + scPrior, permutation",3.268216777237426,0.38030730539776436,False,False
+scgpt,insilico_deletion_margin,"scGPT, in silico deletion",11.033354347458529,1.0,True,True
+tf_sapiens,insilico_deletion_margin,"TranscriptFormer Sapiens, in silico deletion",47.31483761714706,1.0,True,True
+uce_33l,insilico_deletion_margin,"UCE, in silico deletion",139.01754926884215,1.0,True,True
+geneformer_v2,insilico_deletion_margin,"Geneformer V2, in silico deletion",152.07725212847623,1.0,True,True

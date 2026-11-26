@@ -1,0 +1,6 @@
+key,value,description
+s3_tasks_all,37,"number of S3 tasks in all species groups (panel b, header All tasks)"
+s3_tasks_vertebrate,16,"number of S3 tasks of vertebrate species (panel b, header Vertebrates)"
+s3_tasks_invertebrate_or_plant,7,"number of S3 tasks of invertebrate or plant species (panel b, header Invertebrates, plant)"
+s3_tasks_cross_species,10,"number of S3 tasks with support and query from different species (panel b, header Across species)"
+s3_tasks_unseen_by_all,4,"number of S3 tasks from species that no foundation model has seen (panel b, header Species no model saw)"

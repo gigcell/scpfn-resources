@@ -1,0 +1,11 @@
+model,name,s1_seen_tasks,s1_tasks,s3_applicable_tasks,s3_tasks,unseen_species_applicable_tasks,unseen_species_tasks,cell_type_labels_in_pretraining
+uce_33l,UCE,22,72,37,37,4,4,False
+tf_metazoa,TranscriptFormer Metazoa,42,72,37,37,4,4,False
+tf_sapiens,TranscriptFormer Sapiens,42,72,37,37,4,4,False
+scimilarity,SCimilarity,6,72,22,37,0,4,True
+scconcept_170m,scConcept 170M,56,72,31,37,0,4,False
+scconcept_30m,scConcept 30M,25,72,22,37,0,4,False
+scgpt,scGPT,20,72,22,37,0,4,False
+geneformer_v2,Geneformer V2,42,72,22,37,0,4,False
+geneformer_v1,Geneformer V1,6,72,22,37,0,4,False
+scprint2,scPRINT-2,0,72,33,37,0,4,False

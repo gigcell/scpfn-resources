@@ -1,0 +1,5 @@
+key,value,description
+slot_x_mm,2.0,"left edge of the empty slot of panel a, in mm from the left edge of the figure"
+slot_y_mm,5.5,"top edge of the empty slot of panel a, in mm from the top edge of the figure"
+slot_width_mm,176.0,"width of the empty slot of panel a, in mm"
+slot_height_mm,120.58,"height of the empty slot of panel a, in mm; panels b-f start 3 mm below the slot (rounded to 0.1 mm) and take 99 mm, which sets the figure height"
