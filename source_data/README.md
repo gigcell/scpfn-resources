@@ -136,7 +136,7 @@ Panel labels. Numbers that the figure prints in its legend and titles. One row: 
 
 ### `Fig2ab_mean_balanced_accuracy.csv`
 
-Panel a, b. Mean balanced accuracy over tasks of scPFN and of released and prior-trained general-purpose PFNs, per number of labelled cells per class. S3 means use the five support draws that every model ran. One row: one task set, model and number of labelled cells per class.
+Panel a, b. Mean balanced accuracy over tasks of scPFN and of released and prior-trained general-purpose PFNs, per number of labelled cells per class. One row: one task set, model and number of labelled cells per class.
 
 | Column | Description |
 |---|---|

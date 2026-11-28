@@ -4,19 +4,19 @@ age,Donor phenotype: age group,k4,1.875000000000001,,,1,1,1 query collection: no
 disease,Donor phenotype: disease vs control,k2,-1.5740740740740724,-2.4368686868686837,-0.509114583333335,8,7,
 disease,Donor phenotype: disease vs control,k4,0.2733686067019395,-2.118055555555556,2.9809670781893,7,6,
 disease,Donor phenotype: disease vs control,k8,-0.3530092592592583,-0.7118055555555542,-0.069444444444445,4,4,
-donor_all,"Donor phenotype (disease, sex masked, age)",k2,-0.9613245550745548,-1.8445757801226537,0.1334003298289015,16,14,
-donor_all,"Donor phenotype (disease, sex masked, age)",k4,0.1214325797659128,-1.2397394285997227,1.819342960630839,13,11,
-donor_all,"Donor phenotype (disease, sex masked, age)",k8,-0.6737990019240009,-2.022569444444444,0.6746933621933633,8,8,
-pert_unmasked,"Perturbation identity (Replogle, unmasked)",b1,3.288108636288517,,,4,1,1 query collection: no interval
-pert_unmasked,"Perturbation identity (Replogle, unmasked)",b10,5.169474544444903,,,4,1,1 query collection: no interval
-perturbation,"Perturbation identity (Replogle masked, sci-Plex3)",b1,0.7127311459525745,-3.1968352843558883,3.6449059686839216,7,2,
-perturbation,"Perturbation identity (Replogle masked, sci-Plex3)",b10,2.5273413394158246,-1.7342922980195563,5.723566567492361,7,2,
-sex_masked,Donor phenotype: sex (masked),k2,-0.4647667147667156,-1.902462121212121,1.014911014911014,6,6,
-sex_masked,Donor phenotype: sex (masked),k4,-0.4419913419913422,-2.878138528138529,1.3166666666666664,5,5,
-sex_masked,Donor phenotype: sex (masked),k8,-0.9945887445887434,-3.56060606060606,1.5714285714285727,4,4,
-sex_unmasked,Donor phenotype: sex (unmasked),k2,-2.6135161135161145,-6.150974025974029,0.4075877825877823,6,6,
-sex_unmasked,Donor phenotype: sex (unmasked),k4,-0.6296536796536799,-2.5753246753246755,1.3160173160173156,5,5,
-sex_unmasked,Donor phenotype: sex (unmasked),k8,0.1753246753246747,-1.5357142857142845,1.7045454545454517,4,4,
-stage,Developmental stage (zebrafish),b1,3.815855714223703,,,1,1,1 query collection: no interval
-stage,Developmental stage (zebrafish),b10,0.953519466077936,,,1,1,1 query collection: no interval
+donor_all,"Donor phenotype (disease, sex masked, age)",k2,-1.139332311207311,-2.4220516173641164,0.3471517184314796,16,14,
+donor_all,"Donor phenotype (disease, sex masked, age)",k4,0.4007366090699422,-1.0020394774071244,2.119562781494599,13,11,
+donor_all,"Donor phenotype (disease, sex masked, age)",k8,-0.84560636123136,-2.836706912878788,1.0779168169793187,8,8,
+pert_unmasked,"Perturbation identity (Replogle, unmasked)",b1,3.607108635892553,,,4,1,1 query collection: no interval
+pert_unmasked,"Perturbation identity (Replogle, unmasked)",b10,5.487445069791876,,,4,1,1 query collection: no interval
+perturbation,"Perturbation identity (Replogle masked, sci-Plex3)",b1,0.8184780028411638,-3.4754256914927937,4.038905773591632,7,2,
+perturbation,"Perturbation identity (Replogle masked, sci-Plex3)",b10,2.741899680796408,-1.9031880104275691,6.22571544921439,7,2,
+sex_masked,Donor phenotype: sex (masked),k2,-0.9394540644540657,-3.9222582972582978,2.037037037037036,6,6,
+sex_masked,Donor phenotype: sex (masked),k4,0.2841991341991342,-2.0984848484848486,2.161255411255412,5,5,
+sex_masked,Donor phenotype: sex (masked),k8,-1.3382034632034616,-4.962121212121211,2.285714285714288,4,4,
+sex_unmasked,Donor phenotype: sex (unmasked),k2,-2.76412938912939,-6.326839826839829,0.3390452140452133,6,6,
+sex_unmasked,Donor phenotype: sex (unmasked),k4,-0.9943722943722944,-3.7519480519480526,1.541125541125541,5,5,
+sex_unmasked,Donor phenotype: sex (unmasked),k8,0.6190476190476175,-1.357142857142856,2.4999999999999947,4,4,
+stage,Developmental stage (zebrafish),b1,4.148837757040683,,,1,1,1 query collection: no interval
+stage,Developmental stage (zebrafish),b10,0.5425903683191962,,,1,1,1 query collection: no interval
 stage,Developmental stage (zebrafish),b100,-2.891111314617026,,,1,1,1 query collection: no interval
