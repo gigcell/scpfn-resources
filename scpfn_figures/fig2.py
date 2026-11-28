@@ -22,7 +22,7 @@ FOLDER = 'Fig2'
 B3 = ['1', '10', '100']
 H = 162
 # pretraining scale as reported by the model developers
-SCALE = {'tabicl_v2': '~35 million synthetic datasets', 'kumo_large': '~137 million synthetic tables',
+SCALE = {'tabicl_v2': '~35 million synthetic datasets', 'kumo_large': '~138 million synthetic tables',
          'tabpfn35': 'pretraining size not reported'}
 SCPFN_TASKS = '384,000 simulated tasks'
 MODELS_A = [('G1v2p', 'all', style.SCPFN, 'o'), ('tabpfn35', 'hvg2000', style.TABPFN, 's'),
