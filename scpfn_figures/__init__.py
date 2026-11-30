@@ -1,4 +1,4 @@
-"""Figures of the paper 'scPrior: a domain-specific prior improves single-cell analysis from few labels across studies
+"""Figures of the paper 'scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies
 and species', drawn from the source data in source_data/."""
 
 # figure name: module of this package; each module has build(out) and writes <figure>.pdf, .svg and .png

@@ -1,6 +1,6 @@
 # Figures and source data of the scPrior and scPFN paper
 
-Code and source data for the figures of the paper *scPrior: a domain-specific prior improves single-cell analysis from
+Code and source data for the figures of the paper *scPrior: a domain-specific prior boosts single-cell analysis from
 few labels across studies and species*. The simulator scPrior, the model scPFN, their weights and the training and
 evaluation code are in [gigcell/scpfn](https://github.com/gigcell/scpfn).
 
@@ -48,13 +48,16 @@ python make_figures.py Fig2 ExtendedDataFig6    # the named figures
 
 ## Citation
 
-Philipp Flotho, Moritz Piening, Pirya Rani, Matthias Flotho, Andreas Keller. scPrior: a domain-specific prior improves
-single-cell analysis from few labels across studies and species (2026).
+Philipp Flotho, Moritz Piening, Pirya Rani, Matthias Flotho, Andreas Keller. scPrior: a domain-specific prior boosts
+single-cell analysis from few labels across studies and species. bioRxiv 2026.11.29.770017 (2026).
+https://doi.org/10.64898/2026.11.29.770017
 
 ```bibtex
 @article{flotho2026scprior,
-  title  = {{scPrior}: a domain-specific prior improves single-cell analysis from few labels across studies and species},
-  author = {Flotho, Philipp and Piening, Moritz and Rani, Pirya and Flotho, Matthias and Keller, Andreas},
-  year   = {2026}
+  title   = {{scPrior}: a domain-specific prior boosts single-cell analysis from few labels across studies and species},
+  author  = {Flotho, Philipp and Piening, Moritz and Rani, Pirya and Flotho, Matthias and Keller, Andreas},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.11.29.770017}
 }
 ```
